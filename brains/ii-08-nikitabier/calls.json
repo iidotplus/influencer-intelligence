@@ -1150,8 +1150,18 @@
     "url": "https://x.com/nikitabier/status/2022541499326697541"
   },
   {
+    "date": "2026-08-19",
+    "ticker": "MRNA",
+    "chain": null,
+    "address": null,
+    "direction": "buy",
+    "quote": "With cancer vaccines now being discovered with AI ($MRNA), it seems that the US government might actually grow its way out of its budget deficit.",
+    "post_id": "2090215623041462344",
+    "url": "https://x.com/nikitabier/status/2090215623041462344"
+  },
+  {
     "date": "2026-08-25",
-    "ticker": "BITCOIN",
+    "ticker": "BTC",
     "chain": null,
     "address": null,
     "direction": "hold",
@@ -1160,14 +1170,14 @@
     "url": "https://x.com/nikitabier/status/2092090439402659987"
   },
   {
-    "date": "2026-09-09",
-    "ticker": "APPLE",
+    "date": "2026-08-25",
+    "ticker": "SPCX",
     "chain": null,
     "address": null,
-    "direction": "buy",
-    "quote": "I’m buying it. GFY Apple.",
-    "post_id": "2097748652337066266",
-    "url": "https://x.com/nikitabier/status/2097748652337066266"
+    "direction": "hold",
+    "quote": "I don't see this why is news: it's already available on the $SPCX ticker",
+    "post_id": "2092357993560252908",
+    "url": "https://x.com/nikitabier/status/2092357993560252908"
   },
   {
     "date": "2026-10-21",
@@ -1178,5 +1188,25 @@
     "quote": "Funny that basically all AI data centers are being run on natural gas but the cost of NG has been mostly flat or down. $UNL",
     "post_id": "2112780491225285006",
     "url": "https://x.com/nikitabier/status/2112780491225285006"
+  },
+  {
+    "date": "2026-10-29",
+    "ticker": "CYBERSECURITY",
+    "chain": null,
+    "address": null,
+    "direction": "buy",
+    "quote": "I don't own enough cyber security stocks.",
+    "post_id": "2115920436399870078",
+    "url": "https://x.com/nikitabier/status/2115920436399870078"
+  },
+  {
+    "date": "2026-11-21",
+    "ticker": "NVDA",
+    "chain": null,
+    "address": null,
+    "direction": "hold",
+    "quote": "Well, the verdict is out: AI was a fad this whole time and people will stop using it, just like the internet. $NVDA",
+    "post_id": "2123949893014388933",
+    "url": "https://x.com/nikitabier/status/2123949893014388933"
   }
 ]
