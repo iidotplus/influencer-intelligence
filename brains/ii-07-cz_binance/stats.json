@@ -15,10 +15,10 @@
       "median_return": -0.0062
     },
     "7d": {
-      "n": 76,
-      "hit_rate": 0.4868,
-      "mean_return": 0.0138,
-      "median_return": -0.0082
+      "n": 77,
+      "hit_rate": 0.4805,
+      "mean_return": 0.0129,
+      "median_return": -0.0128
     },
     "30d": {
       "n": 76,
@@ -1031,7 +1031,7 @@
     },
     {
       "r_1d": -0.0066,
-      "r_7d": null,
+      "r_7d": -0.0571,
       "r_30d": null,
       "symbol": null,
       "ticker": "BTC",
@@ -1045,7 +1045,7 @@
   ],
   "hold_pairs": 0,
   "calls_total": 78,
-  "computed_at": "2026-11-16T23:47:58.335Z",
+  "computed_at": "2026-11-30T13:42:59.830Z",
   "by_direction": {
     "buy": 25,
     "hold": 52,

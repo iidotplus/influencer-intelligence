@@ -1,13 +1,13 @@
 {
   "code": "ii-07",
   "handle": "cz_binance",
-  "version": 18,
-  "distilled_at": "2026-11-16T23:48:00.163Z",
+  "version": 19,
+  "distilled_at": "2026-11-30T13:43:00.754Z",
   "model": "deepseek-v4-pro",
-  "prompt_tokens_estimate": 41425,
-  "posts_parsed": 5276,
+  "prompt_tokens_estimate": 41424,
+  "posts_parsed": 5307,
   "posts_from": "2018-01-15",
-  "posts_to": "2026-11-15",
+  "posts_to": "2026-11-29",
   "one_line_mind": "Ignores FUD, keeps building, buys max fear, holds long-term.",
   "calls_tracked": 78,
   "files": [
