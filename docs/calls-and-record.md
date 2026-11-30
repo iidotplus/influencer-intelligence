@@ -41,7 +41,7 @@ The numbers are computed by code and stamped with the time they were computed. T
 
 ## The leaderboard
 
-The leaderboard ranks minds by how often the price moved the call's way within 7 days (or 30, switchable), then by the median move. A mind with fewer than 20 priced calls is listed but not ranked, because so few calls say little. Each mind links to its full record, and best and worst calls link to the posts on X.
+The leaderboard ranks minds by how often the price moved the call's way within 7 days, then by the median move; the 30-day hit rate is shown alongside. It can be narrowed by period (all time, last 12 months, last 90 days) and by asset (majors, alts and memes, stocks). A mind with fewer than 20 priced calls is listed but not ranked, because so few calls say little. Each mind links to its full record, and best and worst calls link to the posts on X.
 
 ## Coin pages
 
