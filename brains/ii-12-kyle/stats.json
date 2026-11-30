@@ -204,10 +204,10 @@
       "symbol": null,
       "ticker": "MACHINES",
       "post_id": "1987264926834893141",
-      "price_id": "coingecko:machines-cash",
+      "price_id": "base:0x7F6F8bB1AA8206921e80Ab6aBf1ac5737E39Ab07",
       "called_at": "2025-11-08T21:04:14.000Z",
       "direction": "hold",
-      "matched_by": "symbol",
+      "matched_by": "ticker",
       "price_at_call": 0.000025812723324575562
     },
     {
@@ -551,7 +551,7 @@
   ],
   "hold_pairs": 2,
   "calls_total": 40,
-  "computed_at": "2026-11-24T17:16:40.729Z",
+  "computed_at": "2026-11-30T13:45:00.003Z",
   "by_direction": {
     "buy": 20,
     "hold": 14,

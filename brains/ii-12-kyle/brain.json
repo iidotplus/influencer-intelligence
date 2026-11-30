@@ -1,13 +1,13 @@
 {
   "code": "ii-12",
   "handle": "kyle",
-  "version": 1,
-  "distilled_at": "2026-11-24T17:16:48.287Z",
+  "version": 2,
+  "distilled_at": "2026-11-30T13:45:09.074Z",
   "model": "deepseek-v4-pro",
   "prompt_tokens_estimate": 25726,
-  "posts_parsed": 2430,
+  "posts_parsed": 2443,
   "posts_from": "2009-04-25",
-  "posts_to": "2026-11-23",
+  "posts_to": "2026-11-29",
   "one_line_mind": "Ships products, hunts edge, gets conviction, bets ~1%.",
   "calls_tracked": 40,
   "files": [
