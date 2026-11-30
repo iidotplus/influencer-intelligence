@@ -263,7 +263,7 @@ export default async function Admin() {
       <section className="mt-12">
         <h2 className="text-h3">Brains</h2>
         <p className="mt-2 text-xs text-muted">
-          Main: built by us, or added with {community.mainFollowers.toLocaleString("en-US")}+ followers. The rest of the added ones are Community. Pin either way; &ldquo;auto&rdquo; goes back to the rule.
+          Main: built by us, or added with {community.mainFollowers.toLocaleString("en-US")}+ followers. The rest of the added ones are Community. Pin either way; &ldquo;auto&rdquo; goes back to the rule. &ldquo;Ours&rdquo; on an added mind: it says &ldquo;added by ii&rdquo;, nobody earns $ii for it, and it stays where it is.
         </p>
         <div className="mt-4 flex flex-wrap gap-2">
           {brains.map((b) => {
@@ -284,6 +284,7 @@ export default async function Admin() {
                   <AdminButton action="place-community" handle={b.handle} label="→ community" small />
                 )}
                 {b.placement && <AdminButton action="place-auto" handle={b.handle} label="auto" small />}
+                {b.added && <AdminButton action="make-ours" handle={b.handle} label="→ ours" confirm small />}
               </span>
             );
           })}

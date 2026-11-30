@@ -13,7 +13,7 @@ import { AppLink } from "@/components/ui/AppLink";
 import { community } from "@/config/community";
 import { callRows } from "@/lib/calls";
 import { type ApiBrain, toChatBrain } from "@/lib/chat-brain";
-import { type Intelligence, isCommunity, isMain } from "@/lib/intelligences";
+import { addedByText, type Intelligence, isCommunity, isMain } from "@/lib/intelligences";
 
 import { type AllHistory, AllMinds } from "./AllMinds";
 import { CallsDashboard } from "./CallsDashboard";
@@ -381,7 +381,7 @@ export function AppHome({ intelligences }: { intelligences: Intelligence[] }) {
                     <h1 className="truncate font-pixel text-body">@{it.handle}</h1>
                   </div>
                   <p className="truncate text-xs text-particle">
-                    {isCommunity(it) && <span className="font-pixel text-[10px] text-muted">community{it.addedBy ? ` · added by @${it.addedBy}` : ""} · </span>}
+                    {isCommunity(it) && <span className="font-pixel text-[10px] text-muted">community{addedByText(it) ? ` · added by ${addedByText(it)}` : ""} · </span>}
                     {it.oneLineMind ?? "Unofficial AI model built from public posts."}
                   </p>
                 </div>

@@ -99,6 +99,7 @@ async function readIntelligences(): Promise<Intelligence[]> {
       distilledAt: r.distilled_at ? new Date(r.distilled_at).toISOString() : null,
       tier: tierOf(r),
       addedBy: r.added_by != null && r.show_added_by ? r.added_by_handle : null,
+      ours: Boolean(c.added) && r.added_by == null,
       people: reach.get(r.id) ?? 0,
       followers: r.followers,
       calls: r.calls,

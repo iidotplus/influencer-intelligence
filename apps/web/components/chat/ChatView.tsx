@@ -40,7 +40,7 @@ export type ChatIntelligence = {
   avatar?: string;
   postsParsed: number | null;
   postsPerDay: number | null;
-  /** community minds: who added it, when they show it */
+  /** community minds: who added it, as shown ("@handle" or "ii"), when it's shown */
   community?: boolean;
   addedBy?: string | null;
 };
@@ -494,7 +494,7 @@ function BrainPanel({ intelligence, brain, onOpenBrain }: { intelligence: ChatIn
           </p>
           <p className="truncate font-pixel text-body">@{intelligence.handle}</p>
           <p className="font-mono text-xs text-muted">{formatCount(intelligence.postsParsed)} posts</p>
-          {intelligence.addedBy && <p className="truncate font-mono text-xs text-muted">added by @{intelligence.addedBy}</p>}
+          {intelligence.addedBy && <p className="truncate font-mono text-xs text-muted">added by {intelligence.addedBy}</p>}
         </div>
       </div>
 

@@ -1,3 +1,6 @@
+import { revalidatePath } from "next/cache";
+
+import { community } from "@/config/community";
 import { currentUser } from "@/lib/server/auth";
 import { sql } from "@/lib/server/data";
 import { saveEarlySettings } from "@/lib/server/early";
@@ -36,6 +39,20 @@ export async function POST(req: Request) {
       // pin a mind to the main list or Community; auto = by the follower rule again
       const placement = b.action === "place-auto" ? null : b.action === "place-main" ? "main" : "community";
       await db`update influencers set placement = ${placement} where lower(handle) = lower(${String(b?.handle ?? "")})`;
+      await refreshListings(true);
+      return json({ ok: true });
+    }
+    case "make-ours": {
+      // an added mind becomes ours: "added by ii", nobody earns $ii for it, and it stays in the list it's in now
+      const rows = await db<{ handle: string }[]>`
+        update influencers
+        set placement = coalesce(placement, case when coalesce(followers, 0) >= ${community.mainFollowers} then 'main' else 'community' end), added_by = null
+        where lower(handle) = lower(${String(b?.handle ?? "")}) and added_by is not null
+        returning handle`;
+      for (const r of rows) {
+        revalidatePath(`/i/${r.handle}`);
+        revalidatePath(`/brain/${r.handle}`);
+      }
       await refreshListings(true);
       return json({ ok: true });
     }

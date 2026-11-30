@@ -438,8 +438,8 @@ function WalletForm({ saved, onSave }: { saved: string | null; onSave: (w: strin
 type TaskId = "follow" | "repost" | "reply";
 const TASKS: { id: TaskId; cap: string; title: (s: EarlyState) => string; sub: string; act: string; done: string }[] = [
   { id: "follow", cap: "Follow", title: (s) => (s.settings.xHandle ? `Follow @${s.settings.xHandle}` : "Follow us on X"), sub: "So you see when doors open.", act: "Follow ↗", done: "Following." },
-  { id: "repost", cap: "Repost", title: () => "Like and repost the launch post", sub: "So CT finds us.", act: "Open post ↗", done: "Liked and reposted." },
-  { id: "reply", cap: "Reply", title: () => "Reply to the launch post", sub: "Tell us who to turn into a mind next, then paste the link to your reply.", act: "Reply ↗", done: "Reply found." },
+  { id: "repost", cap: "Repost", title: () => "Like and Repost", sub: "So CT finds us.", act: "Open post ↗", done: "Liked and reposted." },
+  { id: "reply", cap: "Reply", title: () => "Reply", sub: "Tell us who to turn into a mind next, then paste the link to your reply.", act: "Reply ↗", done: "Reply found." },
 ];
 
 function Tasks({ st, onState, onOpen }: { st: EarlyState; onState: (s: EarlyState) => void; onOpen: () => void }) {

@@ -8,7 +8,7 @@ import { BrainAvatar } from "@/components/particles/BrainAvatar";
 import { AppLink } from "@/components/ui/AppLink";
 import { intelligences as launch } from "@/config/intelligences";
 import { site } from "@/config/site";
-import { formatCount } from "@/lib/intelligences";
+import { addedByText, formatCount } from "@/lib/intelligences";
 import { stripCitations } from "@/lib/refs";
 import { findIntelligence, hasDatabase, loadBrain } from "@/lib/server/data";
 
@@ -101,7 +101,7 @@ export default async function BrainProfile({ params }: Props) {
           <p className="mt-3 font-pixel text-xs text-muted">
             {it.postsParsed ? `Built from ${formatCount(it.postsParsed)} public posts` : "Brain not built yet"}
             {brain ? ` · brain v${brain.version} · updated ${day(brain.createdAt)}` : ""}
-            {it.addedBy ? ` · added by @${it.addedBy}` : ""}
+            {addedByText(it) ? ` · added by ${addedByText(it)}` : ""}
           </p>
           <div className="mt-5 flex flex-wrap items-center gap-3">
             <AppLink href={`/i/${it.handle}`} className="btn-ceramic">

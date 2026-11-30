@@ -20,6 +20,8 @@ export type Intelligence = IntelligenceConfig & {
   tier?: Tier;
   /** the X handle of the person who added it, when they show it */
   addedBy?: string | null;
+  /** added after launch, but nobody's to credit (an admin made it ours): shows "added by ii" */
+  ours?: boolean;
   /** different people it has answered (logged in with X) */
   people?: number;
   followers?: number | null;
@@ -42,6 +44,9 @@ export function getIntelligences(): Intelligence[] {
 
 export const isMain = (i: Pick<Intelligence, "tier">) => i.tier !== "community";
 export const isCommunity = (i: Pick<Intelligence, "tier">) => i.tier === "community";
+
+/** "added by …" on an added mind: "@handle", "ii" for one that's ours, null when the person hid it. */
+export const addedByText = (i: Pick<Intelligence, "addedBy" | "ours">): string | null => (i.addedBy ? `@${i.addedBy}` : i.ours ? "ii" : null);
 
 export function formatCount(n: number | null): string {
   if (n == null) return "—";

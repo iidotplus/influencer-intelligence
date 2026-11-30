@@ -4,7 +4,7 @@ import { useMemo, useState } from "react";
 
 import { MindCard } from "@/components/home/IntelligencesSection";
 import { AppLink } from "@/components/ui/AppLink";
-import type { Intelligence } from "@/lib/intelligences";
+import { addedByText, type Intelligence } from "@/lib/intelligences";
 
 type Sort = "popular" | "new" | "calls";
 const SORTS: { id: Sort; label: string }[] = [
@@ -20,7 +20,7 @@ export function CommunityBrowser({ minds }: { minds: Intelligence[] }) {
   const list = useMemo(() => {
     const needle = q.trim().replace(/^@/, "").toLowerCase();
     const found = needle
-      ? minds.filter((m) => m.handle.toLowerCase().includes(needle) || (m.oneLineMind ?? "").toLowerCase().includes(needle) || (m.addedBy ?? "").toLowerCase().includes(needle))
+      ? minds.filter((m) => m.handle.toLowerCase().includes(needle) || (m.oneLineMind ?? "").toLowerCase().includes(needle) || (addedByText(m) ?? "").toLowerCase().includes(needle))
       : minds;
     const by: Record<Sort, (a: Intelligence, b: Intelligence) => number> = {
       popular: (a, b) => (b.people ?? 0) - (a.people ?? 0) || (b.addedAt ?? "").localeCompare(a.addedAt ?? ""),

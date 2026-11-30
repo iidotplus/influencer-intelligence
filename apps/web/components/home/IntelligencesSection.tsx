@@ -8,7 +8,7 @@ import { MindStack } from "@/components/home/MindStack";
 import { BrainAvatar } from "@/components/particles/BrainAvatar";
 import { AppLink } from "@/components/ui/AppLink";
 import { community } from "@/config/community";
-import { formatCount, type Intelligence, isCommunity, isMain } from "@/lib/intelligences";
+import { addedByText, formatCount, type Intelligence, isCommunity, isMain } from "@/lib/intelligences";
 
 export const SIGNATURE_PX = 80;
 
@@ -77,7 +77,7 @@ export function MindCard({ it }: { it: Intelligence }) {
           <span className="truncate font-pixel text-body text-ceramic">@{it.handle}</span>
         </div>
         <p className={`mt-2 line-clamp-2 min-h-[3em] text-sm ${it.oneLineMind ? "text-particle" : "text-muted"}`}>{it.oneLineMind ?? "Brain not distilled yet."}</p>
-        {extra && <p className="mt-3 truncate font-pixel text-[11px] text-muted">{it.addedBy ? <>added by <span className="text-particle">@{it.addedBy}</span></> : "added by the community"}</p>}
+        {extra && <p className="mt-3 truncate font-pixel text-[11px] text-muted">{addedByText(it) ? <>added by <span className="text-particle">{addedByText(it)}</span></> : "added by the community"}</p>}
         <div className={`mt-auto flex items-center justify-between ${extra ? "pt-4" : "pt-6"}`}>
           {extra ? (
             <span className="font-mono text-xs text-muted">

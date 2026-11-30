@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { type ChatBrain, ChatView } from "@/components/chat/ChatView";
 import { intelligences as launch } from "@/config/intelligences";
 import { type BrainFilesLite, toChatBrain } from "@/lib/chat-brain";
+import { addedByText } from "@/lib/intelligences";
 import { findIntelligence, hasDatabase, loadBrain, loadIntelligences } from "@/lib/server/data";
 
 // The same page for everyone, cached at the edge and rebuilt at most every hour (brains change about once a week); a saved chat
@@ -36,7 +37,7 @@ export default async function IntelligencePage({ params }: Props) {
 
   return (
     <ChatView
-      intelligence={{ code: it.code, handle: it.handle, displayName: it.displayName, color: it.color, avatar: it.avatar, postsParsed: it.postsParsed, postsPerDay: it.postsPerDay, community: it.tier === "community", addedBy: it.addedBy ?? null }}
+      intelligence={{ code: it.code, handle: it.handle, displayName: it.displayName, color: it.color, avatar: it.avatar, postsParsed: it.postsParsed, postsPerDay: it.postsPerDay, community: it.tier === "community", addedBy: addedByText(it) }}
       brain={chatBrain}
     />
   );
