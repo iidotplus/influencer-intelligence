@@ -9,16 +9,16 @@
   ],
   "horizons": {
     "1d": {
-      "n": 19,
-      "hit_rate": 0.4737,
-      "mean_return": 0.0312,
-      "median_return": 0
+      "n": 21,
+      "hit_rate": 0.5238,
+      "mean_return": 0.0458,
+      "median_return": 0.0065
     },
     "7d": {
-      "n": 18,
-      "hit_rate": 0.5,
-      "mean_return": 0.0197,
-      "median_return": 0.0025
+      "n": 21,
+      "hit_rate": 0.4762,
+      "mean_return": -0.0659,
+      "median_return": -0.0055
     },
     "30d": {
       "n": 18,
@@ -232,7 +232,7 @@
       "post_id": "1996270789385969821",
       "price_id": "stock:TSLA",
       "called_at": "2025-12-03T17:30:19.000Z",
-      "direction": "buy",
+      "direction": "hold",
       "matched_by": "stock",
       "price_at_call": 446.739990234375
     },
@@ -297,7 +297,7 @@
       "post_id": "2067326045368484137",
       "price_id": "coingecko:spacex-backpack-securities",
       "called_at": "2026-06-17T19:18:32.000Z",
-      "direction": "buy",
+      "direction": "hold",
       "matched_by": "symbol",
       "price_at_call": 197.598142383896
     },
@@ -329,7 +329,7 @@
     },
     {
       "r_1d": -0.0329,
-      "r_7d": null,
+      "r_7d": 0.0335,
       "r_30d": null,
       "symbol": null,
       "ticker": "ANTHROPIC",
@@ -339,17 +339,43 @@
       "direction": "buy",
       "matched_by": "ticker",
       "price_at_call": 924.2330814497572
+    },
+    {
+      "r_1d": 0.0178,
+      "r_7d": -0.9013,
+      "r_30d": null,
+      "symbol": null,
+      "ticker": "ANTHROPIC",
+      "post_id": "2123520886481285607",
+      "price_id": "solana:Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw",
+      "called_at": "2026-11-19T20:56:47.000Z",
+      "direction": "hold",
+      "matched_by": "ticker",
+      "price_at_call": 608.6811995051687
+    },
+    {
+      "r_1d": 0.3517,
+      "r_7d": -0.8715,
+      "r_30d": null,
+      "symbol": null,
+      "ticker": "ANTHROPIC",
+      "post_id": "2123560388318912562",
+      "price_id": "solana:Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw",
+      "called_at": "2026-11-19T23:33:45.000Z",
+      "direction": "hold",
+      "matched_by": "ticker",
+      "price_at_call": 472.11592742517183
     }
   ],
   "hold_pairs": 0,
-  "calls_total": 24,
-  "computed_at": "2026-11-16T11:20:52.825Z",
+  "calls_total": 26,
+  "computed_at": "2026-11-30T13:43:57.058Z",
   "by_direction": {
-    "buy": 24,
-    "hold": 0,
+    "buy": 22,
+    "hold": 4,
     "sell": 0
   },
-  "calls_priced": 19,
+  "calls_priced": 21,
   "price_source": "DefiLlama coins API, small coins found on DexScreener (+ GeckoTerminal); Yahoo Finance (stocks, ETFs, metals)",
   "median_hold_days": null
 }

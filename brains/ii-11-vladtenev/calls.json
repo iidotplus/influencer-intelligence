@@ -154,7 +154,7 @@
     "ticker": "TSLA",
     "chain": null,
     "address": null,
-    "direction": "buy",
+    "direction": "hold",
     "quote": "Welcome to @RobinhoodApp to all the $TSLA shareholders who transferred more than $1.4B to Robinhood",
     "post_id": "1996270789385969821",
     "url": "https://x.com/vladtenev/status/1996270789385969821"
@@ -204,7 +204,7 @@
     "ticker": "SPCX",
     "chain": null,
     "address": null,
-    "direction": "buy",
+    "direction": "hold",
     "quote": "Congratulations to the 855,424 Robinhood customers who requested shares in the $SPCX IPO — you're now $SPCX owners.",
     "post_id": "2067326045368484137",
     "url": "https://x.com/vladtenev/status/2067326045368484137"
@@ -238,5 +238,25 @@
     "quote": "Now, eligible customers can request Anthropic shares at the IPO price before they hit the exchange.",
     "post_id": "2120151012510212247",
     "url": "https://x.com/vladtenev/status/2120151012510212247"
+  },
+  {
+    "date": "2026-11-19",
+    "ticker": "ANTHROPIC",
+    "chain": null,
+    "address": null,
+    "direction": "hold",
+    "quote": "Big day for the Robinhood customers who became Anthropic owners today.",
+    "post_id": "2123520886481285607",
+    "url": "https://x.com/vladtenev/status/2123520886481285607"
+  },
+  {
+    "date": "2026-11-19",
+    "ticker": "ANTHROPIC",
+    "chain": null,
+    "address": null,
+    "direction": "hold",
+    "quote": "Anthropic went public today and our Stock Token is already live on Robinhood Chain.",
+    "post_id": "2123560388318912562",
+    "url": "https://x.com/vladtenev/status/2123560388318912562"
   }
 ]
