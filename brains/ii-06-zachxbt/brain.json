@@ -1,13 +1,13 @@
 {
   "code": "ii-06",
   "handle": "zachxbt",
-  "version": 14,
-  "distilled_at": "2026-11-16T11:19:13.888Z",
+  "version": 15,
+  "distilled_at": "2026-11-30T13:42:46.667Z",
   "model": "deepseek-v4-pro",
-  "prompt_tokens_estimate": 27198,
-  "posts_parsed": 3702,
+  "prompt_tokens_estimate": 27196,
+  "posts_parsed": 3703,
   "posts_from": "2021-05-16",
-  "posts_to": "2026-10-30",
+  "posts_to": "2026-11-17",
   "one_line_mind": "Follows the money, names the scammer, posts the receipts.",
   "calls_tracked": 13,
   "files": [
