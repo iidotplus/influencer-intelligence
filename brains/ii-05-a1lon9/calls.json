@@ -635,9 +635,19 @@
     "chain": null,
     "address": null,
     "direction": "buy",
-    "quote": "it's only right that the leading app in trading edge supports everything that traders want to speculate on. the pump fun app is not just for",
+    "quote": "trade Robinhood tokens now. 0% fees on Solana.",
     "post_id": "2074864951185801486",
     "url": "https://x.com/a1lon9/status/2074864951185801486"
+  },
+  {
+    "date": "2026-10-15",
+    "ticker": "HUGO",
+    "chain": null,
+    "address": null,
+    "direction": "buy",
+    "quote": "investing in hugo at 13k is like investing in bitcoin at 13k",
+    "post_id": "2110782663636259306",
+    "url": "https://x.com/a1lon9/status/2110782663636259306"
   },
   {
     "date": "2026-10-15",
@@ -645,8 +655,18 @@
     "chain": null,
     "address": null,
     "direction": "hold",
-    "quote": "since Custom Pairs launched last month, 0.33% of the current circulating supply (~$5.9M) has been taken out of circulation",
+    "quote": "0.33% of the current circulating supply (~$5.9M) has been taken out of circulation",
     "post_id": "2110876217591177396",
     "url": "https://x.com/a1lon9/status/2110876217591177396"
+  },
+  {
+    "date": "2026-10-16",
+    "ticker": "PUMP",
+    "chain": null,
+    "address": null,
+    "direction": "hold",
+    "quote": "Why invest your time and social capital building your Pumpfun profile if you don’t have certainty around the longevity and scalability of the total pot?",
+    "post_id": "2111168024065540192",
+    "url": "https://x.com/a1lon9/status/2111168024065540192"
   }
 ]
