@@ -27835,7 +27835,17 @@
     "chain": null,
     "address": null,
     "direction": "sell",
-    "quote": "still believe good spot to de-risk here for both stocks & crypto",
+    "quote": "multiple major tech earnings this week -10% selloffs after hours btc & eth accelerating to downside largest centralized exchange hack in cry",
+    "post_id": "2115976433302409694",
+    "url": "https://x.com/blknoiz06/status/2115976433302409694"
+  },
+  {
+    "date": "2026-10-30",
+    "ticker": "ETH",
+    "chain": null,
+    "address": null,
+    "direction": "sell",
+    "quote": "multiple major tech earnings this week -10% selloffs after hours btc & eth accelerating to downside largest centralized exchange hack in cry",
     "post_id": "2115976433302409694",
     "url": "https://x.com/blknoiz06/status/2115976433302409694"
   },
@@ -27880,22 +27890,12 @@
     "url": "https://x.com/blknoiz06/status/2118292132876480727"
   },
   {
-    "date": "2026-11-05",
-    "ticker": "BTC",
-    "chain": null,
-    "address": null,
-    "direction": "sell",
-    "quote": "i dont think 75k holds",
-    "post_id": "2118398194996461874",
-    "url": "https://x.com/blknoiz06/status/2118398194996461874"
-  },
-  {
     "date": "2026-11-06",
     "ticker": "SOL",
     "chain": null,
     "address": null,
     "direction": "sell",
-    "quote": "shorted 1M $SOL this morning on pump &amp; made $35k from the callout rewards while trade's pnl is only ~$60k dont think ppl are realizing h",
+    "quote": "shorted 1M $SOL this morning on pump &amp; made $35k from the callout rewards while trade's pnl is only ~$60k",
     "post_id": "2118531055984537766",
     "url": "https://x.com/blknoiz06/status/2118531055984537766"
   },
@@ -27925,7 +27925,7 @@
     "chain": "solana",
     "address": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
     "direction": "buy",
-    "quote": "current portfolio long: bonds, oil, solana:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+    "quote": "current portfolio long: bonds, oil, solana:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump short: everything else",
     "post_id": "2120967022272008380",
     "url": "https://x.com/blknoiz06/status/2120967022272008380"
   },
@@ -27935,19 +27935,19 @@
     "chain": "solana",
     "address": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
     "direction": "buy",
-    "quote": "current portfolio long: bonds, oil",
+    "quote": "current portfolio long: bonds, oil, solana:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump short: everything else",
     "post_id": "2120967022272008380",
     "url": "https://x.com/blknoiz06/status/2120967022272008380"
   },
   {
-    "date": "2026-11-14",
-    "ticker": "PUMP",
+    "date": "2026-11-12",
+    "ticker": "CA",
     "chain": null,
     "address": null,
-    "direction": "buy",
-    "quote": "prolly get to rebuy pump at like .002",
-    "post_id": "2121650205745635538",
-    "url": "https://x.com/blknoiz06/status/2121650205745635538"
+    "direction": "sell",
+    "quote": "let's ride https://t.co/aLeJRwxYTF",
+    "post_id": "2120978487343558720",
+    "url": "https://x.com/blknoiz06/status/2120978487343558720"
   },
   {
     "date": "2026-11-15",
@@ -27960,23 +27960,173 @@
     "url": "https://x.com/blknoiz06/status/2121807676539830767"
   },
   {
-    "date": "2026-11-15",
-    "ticker": "BTC",
+    "date": "2026-11-19",
+    "ticker": "HYPE",
     "chain": null,
     "address": null,
-    "direction": "hold",
-    "quote": "closed shorts yesterday currently expecting chop at these levels before another major trending move",
-    "post_id": "2121931459783201053",
-    "url": "https://x.com/blknoiz06/status/2121931459783201053"
+    "direction": "sell",
+    "quote": "think u can short hype here at 69 stop like 72 target 55",
+    "post_id": "2123490518277476441",
+    "url": "https://x.com/blknoiz06/status/2123490518277476441"
   },
   {
-    "date": "2026-11-16",
+    "date": "2026-11-21",
+    "ticker": "DRV",
+    "chain": null,
+    "address": null,
+    "direction": "buy",
+    "quote": "gonna try to bid for a bounce this week $DRV - options onchain picking up momentum with revenue inflecting up",
+    "post_id": "2124201919153307945",
+    "url": "https://x.com/blknoiz06/status/2124201919153307945"
+  },
+  {
+    "date": "2026-11-21",
+    "ticker": "VVV",
+    "chain": null,
+    "address": null,
+    "direction": "buy",
+    "quote": "$VVV - ai breakout consumer app + privacy narrative with attention on anthropic ipo at 1/1000th price",
+    "post_id": "2124201919153307945",
+    "url": "https://x.com/blknoiz06/status/2124201919153307945"
+  },
+  {
+    "date": "2026-11-21",
     "ticker": "ZEC",
     "chain": null,
     "address": null,
     "direction": "buy",
-    "quote": "watching zcash:native for a deeper pullback, with $750 as a key level where historical resistance could turn into support",
-    "post_id": "2122284970949718155",
-    "url": "https://x.com/blknoiz06/status/2122284970949718155"
+    "quote": "$ZEC - retested key weekly support 700-750 & prior all time high, leader of this bull in crypto & most likely to get bid as risk beta",
+    "post_id": "2124201919153307945",
+    "url": "https://x.com/blknoiz06/status/2124201919153307945"
+  },
+  {
+    "date": "2026-11-21",
+    "ticker": "HYPE",
+    "chain": null,
+    "address": null,
+    "direction": "buy",
+    "quote": "$HYPE - equity perps supercycle + range lows retest",
+    "post_id": "2124201919153307945",
+    "url": "https://x.com/blknoiz06/status/2124201919153307945"
+  },
+  {
+    "date": "2026-11-21",
+    "ticker": "PUMP",
+    "chain": null,
+    "address": null,
+    "direction": "buy",
+    "quote": "$PUMP - crushing mobile app distro & now have perps + pred markets functionality",
+    "post_id": "2124201919153307945",
+    "url": "https://x.com/blknoiz06/status/2124201919153307945"
+  },
+  {
+    "date": "2026-11-21",
+    "ticker": "BTC",
+    "chain": null,
+    "address": null,
+    "direction": "buy",
+    "quote": "$BTC - respect the king",
+    "post_id": "2124201919153307945",
+    "url": "https://x.com/blknoiz06/status/2124201919153307945"
+  },
+  {
+    "date": "2026-11-21",
+    "ticker": "PEARL",
+    "chain": null,
+    "address": null,
+    "direction": "buy",
+    "quote": "$PEARL - ai bitcoin been mostly short past month but think easy part of downtrend is over now",
+    "post_id": "2124201919153307945",
+    "url": "https://x.com/blknoiz06/status/2124201919153307945"
+  },
+  {
+    "date": "2026-11-21",
+    "ticker": "BTC",
+    "chain": null,
+    "address": null,
+    "direction": "sell",
+    "quote": "paid +$18k today for callouts on higher market cap tokens im already holding & winning perps trades, no new pairs or microcaps, bagworkers a",
+    "post_id": "2124254615105315265",
+    "url": "https://x.com/blknoiz06/status/2124254615105315265"
+  },
+  {
+    "date": "2026-11-21",
+    "ticker": "SOL",
+    "chain": null,
+    "address": null,
+    "direction": "sell",
+    "quote": "paid +$18k today for callouts on higher market cap tokens im already holding & winning perps trades, no new pairs or microcaps, bagworkers a",
+    "post_id": "2124254615105315265",
+    "url": "https://x.com/blknoiz06/status/2124254615105315265"
+  },
+  {
+    "date": "2026-11-22",
+    "ticker": "DRV",
+    "chain": null,
+    "address": null,
+    "direction": "buy",
+    "quote": "$ZEC $HYPE $PUMP - [ZEHYPERPUMP] all 3 also at high probability bounce spots, likely bottom Monday/Tuesday &amp; set the lows for November m",
+    "post_id": "2124497063773872582",
+    "url": "https://x.com/blknoiz06/status/2124497063773872582"
+  },
+  {
+    "date": "2026-11-22",
+    "ticker": "VVV",
+    "chain": null,
+    "address": null,
+    "direction": "buy",
+    "quote": "$ZEC $HYPE $PUMP - [ZEHYPERPUMP] all 3 also at high probability bounce spots, likely bottom Monday/Tuesday &amp; set the lows for November m",
+    "post_id": "2124497063773872582",
+    "url": "https://x.com/blknoiz06/status/2124497063773872582"
+  },
+  {
+    "date": "2026-11-22",
+    "ticker": "PEARL",
+    "chain": null,
+    "address": null,
+    "direction": "buy",
+    "quote": "$ZEC $HYPE $PUMP - [ZEHYPERPUMP] all 3 also at high probability bounce spots, likely bottom Monday/Tuesday &amp; set the lows for November m",
+    "post_id": "2124497063773872582",
+    "url": "https://x.com/blknoiz06/status/2124497063773872582"
+  },
+  {
+    "date": "2026-11-22",
+    "ticker": "ZEC",
+    "chain": null,
+    "address": null,
+    "direction": "buy",
+    "quote": "$ZEC $HYPE $PUMP - [ZEHYPERPUMP] all 3 also at high probability bounce spots",
+    "post_id": "2124497063773872582",
+    "url": "https://x.com/blknoiz06/status/2124497063773872582"
+  },
+  {
+    "date": "2026-11-22",
+    "ticker": "HYPE",
+    "chain": null,
+    "address": null,
+    "direction": "buy",
+    "quote": "$ZEC $HYPE $PUMP - [ZEHYPERPUMP] all 3 also at high probability bounce spots",
+    "post_id": "2124497063773872582",
+    "url": "https://x.com/blknoiz06/status/2124497063773872582"
+  },
+  {
+    "date": "2026-11-22",
+    "ticker": "PUMP",
+    "chain": null,
+    "address": null,
+    "direction": "buy",
+    "quote": "$ZEC $HYPE $PUMP - [ZEHYPERPUMP] all 3 also at high probability bounce spots",
+    "post_id": "2124497063773872582",
+    "url": "https://x.com/blknoiz06/status/2124497063773872582"
+  },
+  {
+    "date": "2026-11-23",
+    "ticker": "CA",
+    "chain": "solana",
+    "address": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+    "direction": "buy",
+    "quote": "let's ride solana:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump 🩵",
+    "post_id": "2124932996654629321",
+    "url": "https://x.com/blknoiz06/status/2124932996654629321"
   }
 ]
