@@ -633,10 +633,10 @@
       "symbol": null,
       "ticker": "CUPSEY",
       "post_id": "1858954678219776231",
-      "price_id": "solana:5PsnNwPmMtsGZgG6ZqMoDJJi28BR5xpAotXHHiQhpump",
+      "price_id": "coingecko:cupsey",
       "called_at": "2024-11-19T19:25:07.000Z",
       "direction": "buy",
-      "matched_by": "ticker",
+      "matched_by": "symbol",
       "price_at_call": 0.00607943
     },
     {
@@ -902,7 +902,7 @@
   ],
   "hold_pairs": 0,
   "calls_total": 67,
-  "computed_at": "2026-11-30T13:42:35.345Z",
+  "computed_at": "2026-12-01T05:52:59.684Z",
   "by_direction": {
     "buy": 49,
     "hold": 14,
