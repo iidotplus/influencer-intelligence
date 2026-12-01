@@ -27,8 +27,8 @@ export async function earlySettings(): Promise<EarlySettings> {
   if (cached && Date.now() - cached.at < 30_000) return cached.s;
   const rows = await sql()<{ key: string; value: string }[]>`select key, value from settings where key in ('early_x_handle', 'early_launch_url')`.catch(() => []);
   const get = (k: string) => rows.find((r) => r.key === k)?.value ?? "";
-  const launchUrl = get("early_launch_url");
-  const s = { xHandle: get("early_x_handle"), launchUrl, launchId: launchUrl.match(/\/status\/(\d+)/)?.[1] ?? null };
+  const launchUrl = get("early_launch_url") || early.launchUrl;
+  const s = { xHandle: get("early_x_handle") || early.xHandle, launchUrl, launchId: launchUrl.match(/\/status\/(\d+)/)?.[1] ?? null };
   cached = { at: Date.now(), s };
   return s;
 }
@@ -173,6 +173,7 @@ export async function earlyAction(user: User, body: { action?: string; wallet?: 
     }
     case "task": {
       if (!row?.wallet) return fail(400, "Add your wallet first.");
+      if (body.task === "repost" && !(await earlySettings()).launchId) return fail(400, "Opens at launch.");
       if (body.task === "follow") await db`update early set follow_at = coalesce(follow_at, now()), updated_at = now() where user_id = ${user.id}`;
       else if (body.task === "repost") await db`update early set repost_at = coalesce(repost_at, now()), updated_at = now() where user_id = ${user.id}`;
       else return fail(400, "Unknown task.");
@@ -180,6 +181,7 @@ export async function earlyAction(user: User, body: { action?: string; wallet?: 
     }
     case "reply": {
       if (!row?.wallet) return fail(400, "Add your wallet first.");
+      if (!(await earlySettings()).launchId) return fail(400, "Opens at launch.");
       const m = String(body.url ?? "").trim().match(REPLY);
       if (!m) return fail(400, "That's not a link to a post. Open your reply on X, tap Share, then Copy link.");
       if (m[1].toLowerCase() !== user.handle.toLowerCase()) return fail(400, `That reply is from @${m[1]}. Paste the one you posted as @${user.handle}.`);

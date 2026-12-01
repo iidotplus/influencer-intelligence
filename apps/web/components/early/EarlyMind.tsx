@@ -451,8 +451,9 @@ function Tasks({ st, onState, onOpen }: { st: EarlyState; onState: (s: EarlyStat
   const xh = st.settings.xHandle;
   const links: Record<TaskId, string | null> = {
     follow: xh ? `https://x.com/intent/follow?screen_name=${encodeURIComponent(xh)}` : null,
-    repost: st.settings.launchUrl || (xh ? `https://x.com/${xh}` : null),
-    reply: st.settings.launchId ? `https://x.com/intent/post?in_reply_to=${st.settings.launchId}` : xh ? `https://x.com/${xh}` : null,
+    // like, repost and reply are on the launch post: they open once it's set
+    repost: st.settings.launchId ? st.settings.launchUrl : null,
+    reply: st.settings.launchId ? `https://x.com/intent/post?in_reply_to=${st.settings.launchId}` : null,
   };
 
   const check = async (id: TaskId, body: object) => {

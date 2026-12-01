@@ -20,4 +20,4 @@ Adding a mind earns $ii on its own: see [What you get for adding one](./add-a-mi
 
 Tasks are saved when you report them, and every task is **re-checked before doors open**; undo one and you lose the spot. The date goes out on the project's X account first. Nothing on this page uses the model, so it costs nothing to run.
 
-The project's X account and the launch post are set on the admin page, not in code. People who joined when this page was called Early are on the waitlist with the same number.
+The project's X account and the launch post come from [`apps/web/config/early.ts`](../apps/web/config/early.ts); the admin page can set others without a deploy. Until there is a launch post, only the follow task is open. People who joined when this page was called Early are on the waitlist with the same number.
