@@ -70,7 +70,7 @@ export async function overBudget(): Promise<Busy | null> {
  * The owner's account, for when ADMIN_HANDLES isn't set. This repository is
  * public, so only a SHA-256 of the lower-case handle is kept here.
  */
-const OWNER_SHA256 = "05410ed9564c68be6b24a405f178efdd22a903ff85f25e39fa246c0252d28562";
+const OWNER_SHA256 = "7d09de658f60061d760f74592b81177c4ac6e7ed50afc7f5e5ef96ad1b8c655f";
 
 /** X handles allowed on /admin (comma-separated ADMIN_HANDLES; the owner by default). */
 export function isAdmin(user: User | null): boolean {
