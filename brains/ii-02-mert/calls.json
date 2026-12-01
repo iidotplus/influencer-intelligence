@@ -3790,6 +3790,16 @@
     "url": "https://x.com/mert/status/2106077183651565647"
   },
   {
+    "date": "2026-10-03",
+    "ticker": "HELIUSPRIVACY",
+    "chain": null,
+    "address": null,
+    "direction": "buy",
+    "quote": "if youre on Solana and haven't thought about @HeliusPrivacy, I humbly guarantee you will fall behind your competitors",
+    "post_id": "2106367720841257227",
+    "url": "https://x.com/mert/status/2106367720841257227"
+  },
+  {
     "date": "2026-10-09",
     "ticker": "ZEC",
     "chain": null,
@@ -3810,24 +3820,34 @@
     "url": "https://x.com/mert/status/2110580548620173419"
   },
   {
-    "date": "2026-11-04",
-    "ticker": "ZEC",
+    "date": "2026-10-23",
+    "ticker": "SOL",
     "chain": null,
     "address": null,
     "direction": "hold",
-    "quote": "trillions",
-    "post_id": "2117814639056564276",
-    "url": "https://x.com/mert/status/2117814639056564276"
+    "quote": "promises made, promises kept thank you anatoly for the generational poverty",
+    "post_id": "2113606821692727329",
+    "url": "https://x.com/mert/status/2113606821692727329"
   },
   {
     "date": "2026-11-17",
     "ticker": "SOL",
     "chain": null,
     "address": null,
-    "direction": "hold",
+    "direction": "buy",
     "quote": "MOGGED I WON, KICK ROCKS @TOLY SOL IS MONEY $1,000",
     "post_id": "2122694859660083531",
     "url": "https://x.com/mert/status/2122694859660083531"
+  },
+  {
+    "date": "2026-11-18",
+    "ticker": "HELIUSPRIVACY",
+    "chain": null,
+    "address": null,
+    "direction": "buy",
+    "quote": "if youre moving funds onchain as a business on Solana, get in touch and encrypt your money",
+    "post_id": "2123038349510193318",
+    "url": "https://x.com/mert/status/2123038349510193318"
   },
   {
     "date": "2026-11-20",

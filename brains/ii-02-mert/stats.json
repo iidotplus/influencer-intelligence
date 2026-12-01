@@ -10,21 +10,21 @@
   "horizons": {
     "1d": {
       "n": 359,
-      "hit_rate": 0.5209,
-      "mean_return": 0.0123,
-      "median_return": 0.0027
+      "hit_rate": 0.5181,
+      "mean_return": 0.0117,
+      "median_return": 0.0024
     },
     "7d": {
       "n": 359,
-      "hit_rate": 0.5376,
-      "mean_return": 0.0237,
-      "median_return": 0.0104
+      "hit_rate": 0.5348,
+      "mean_return": 0.0236,
+      "median_return": 0.0102
     },
     "30d": {
-      "n": 355,
-      "hit_rate": 0.4873,
-      "mean_return": 0.0813,
-      "median_return": -0.0104
+      "n": 356,
+      "hit_rate": 0.4831,
+      "mean_return": 0.078,
+      "median_return": -0.0168
     }
   },
   "per_call": [
@@ -81,17 +81,17 @@
       "price_at_call": 26.03
     },
     {
-      "r_1d": -0.0051,
-      "r_7d": 0.0349,
-      "r_30d": 0.0483,
+      "r_1d": -0.0922,
+      "r_7d": -0.067,
+      "r_30d": -0.7113,
       "symbol": null,
       "ticker": "HONEY",
       "post_id": "1635811514350292992",
-      "price_id": "bsc:0xFa363022816aBf82f18a9C2809dCd2BB393F6AC5",
+      "price_id": "coingecko:hivemapper",
       "called_at": "2023-03-15T01:13:51.000Z",
       "direction": "buy",
-      "matched_by": "ticker",
-      "price_at_call": 1.4977049268810159
+      "matched_by": "symbol",
+      "price_at_call": 0.04308251
     },
     {
       "r_1d": null,
@@ -4368,7 +4368,7 @@
       "called_at": "2026-02-26T18:22:15.000Z",
       "direction": "sell",
       "matched_by": "stock",
-      "price_at_call": 184.4583740234375
+      "price_at_call": 184.45835876464844
     },
     {
       "r_1d": 0.078,
@@ -4956,6 +4956,19 @@
       "price_at_call": 1365.3887575891222
     },
     {
+      "r_1d": null,
+      "r_7d": null,
+      "r_30d": null,
+      "symbol": null,
+      "ticker": "HELIUSPRIVACY",
+      "post_id": "2106367720841257227",
+      "price_id": null,
+      "called_at": "2026-10-03T12:56:13.000Z",
+      "direction": "buy",
+      "matched_by": null,
+      "price_at_call": null
+    },
+    {
       "r_1d": 0.022,
       "r_7d": 0.0286,
       "r_30d": 0.0499,
@@ -4982,17 +4995,17 @@
       "price_at_call": 80785.88328804653
     },
     {
-      "r_1d": 0.1217,
-      "r_7d": -0.1288,
-      "r_30d": null,
+      "r_1d": -0.027,
+      "r_7d": -0.0736,
+      "r_30d": -0.321,
       "symbol": null,
-      "ticker": "ZEC",
-      "post_id": "2117814639056564276",
-      "price_id": "coingecko:zcash",
-      "called_at": "2026-11-04T03:02:11.000Z",
+      "ticker": "SOL",
+      "post_id": "2113606821692727329",
+      "price_id": "coingecko:solana",
+      "called_at": "2026-10-23T12:21:49.000Z",
       "direction": "hold",
       "matched_by": null,
-      "price_at_call": 1171.4997689856716
+      "price_at_call": 104.37741963947985
     },
     {
       "r_1d": 0.0039,
@@ -5003,9 +5016,22 @@
       "post_id": "2122694859660083531",
       "price_id": "coingecko:solana",
       "called_at": "2026-11-17T14:14:26.000Z",
-      "direction": "hold",
+      "direction": "buy",
       "matched_by": null,
       "price_at_call": 73.8220212
+    },
+    {
+      "r_1d": null,
+      "r_7d": null,
+      "r_30d": null,
+      "symbol": null,
+      "ticker": "HELIUSPRIVACY",
+      "post_id": "2123038349510193318",
+      "price_id": null,
+      "called_at": "2026-11-18T12:59:21.000Z",
+      "direction": "buy",
+      "matched_by": null,
+      "price_at_call": null
     },
     {
       "r_1d": 0.0372,
@@ -5022,11 +5048,11 @@
     }
   ],
   "hold_pairs": 11,
-  "calls_total": 384,
-  "computed_at": "2026-11-30T13:42:24.099Z",
+  "calls_total": 386,
+  "computed_at": "2026-12-01T05:53:52.623Z",
   "by_direction": {
-    "buy": 218,
-    "hold": 144,
+    "buy": 221,
+    "hold": 143,
     "sell": 22
   },
   "calls_priced": 359,
