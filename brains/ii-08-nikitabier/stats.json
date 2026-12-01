@@ -10,21 +10,21 @@
   "horizons": {
     "1d": {
       "n": 53,
-      "hit_rate": 0.4528,
-      "mean_return": 0.0235,
+      "hit_rate": 0.4717,
+      "mean_return": 0.0243,
       "median_return": 0
     },
     "7d": {
       "n": 53,
-      "hit_rate": 0.5472,
-      "mean_return": 0.0299,
-      "median_return": 0.0082
+      "hit_rate": 0.566,
+      "mean_return": 0.0321,
+      "median_return": 0.0086
     },
     "30d": {
       "n": 52,
-      "hit_rate": 0.5,
-      "mean_return": -0.0084,
-      "median_return": 0.0027
+      "hit_rate": 0.4808,
+      "mean_return": -0.0095,
+      "median_return": -0.0107
     }
   },
   "per_call": [
@@ -117,7 +117,7 @@
       "called_at": "2020-07-14T03:12:56.000Z",
       "direction": "buy",
       "matched_by": "stock",
-      "price_at_call": 136.63134765625
+      "price_at_call": 136.63131713867188
     },
     {
       "r_1d": null,
@@ -832,7 +832,7 @@
       "called_at": "2022-10-27T16:30:05.000Z",
       "direction": "buy",
       "matched_by": "stock",
-      "price_at_call": 97.01085662841797
+      "price_at_call": 97.01084899902344
     },
     {
       "r_1d": null,
@@ -1014,7 +1014,7 @@
       "called_at": "2023-11-14T14:29:13.000Z",
       "direction": "buy",
       "matched_by": "stock",
-      "price_at_call": 78.94087982177734
+      "price_at_call": 78.94088745117188
     },
     {
       "r_1d": null,
@@ -1131,7 +1131,7 @@
       "called_at": "2023-12-30T18:22:35.000Z",
       "direction": "hold",
       "matched_by": "stock",
-      "price_at_call": 90.23715209960938
+      "price_at_call": 90.2371597290039
     },
     {
       "r_1d": 0.0138,
@@ -1166,10 +1166,10 @@
       "symbol": null,
       "ticker": "DOGWIFHAT",
       "post_id": "1764431294975369258",
-      "price_id": "coingecko:dogwifhat-eth",
+      "price_id": "ethereum:0x8AEC4bbDcfB451aA289bfBD3C2F4E34A44ADa1be",
       "called_at": "2024-03-03T23:22:56.000Z",
       "direction": "hold",
-      "matched_by": "symbol",
+      "matched_by": "ticker",
       "price_at_call": 0.04194884
     },
     {
@@ -1274,7 +1274,7 @@
       "called_at": "2024-12-14T17:47:34.000Z",
       "direction": "buy",
       "matched_by": "stock",
-      "price_at_call": 121.7568359375
+      "price_at_call": 121.75682830810547
     },
     {
       "r_1d": 0.0123,
@@ -1287,7 +1287,7 @@
       "called_at": "2024-12-25T03:26:00.000Z",
       "direction": "buy",
       "matched_by": "stock",
-      "price_at_call": 120.43052673339844
+      "price_at_call": 120.4305191040039
     },
     {
       "r_1d": 0.0868,
@@ -1537,17 +1537,17 @@
       "price_at_call": 164.4738086791976
     },
     {
-      "r_1d": -0.0199,
-      "r_7d": -0.028,
-      "r_30d": 0.0424,
+      "r_1d": 0.0202,
+      "r_7d": 0.0852,
+      "r_30d": -0.0152,
       "symbol": null,
-      "ticker": "BTC",
+      "ticker": "BITCOIN",
       "post_id": "2092090439402659987",
-      "price_id": "coingecko:bitcoin",
+      "price_id": "ethereum:0x72e4f9F808C49A2a61dE9C5896298920Dc4EEEa9",
       "called_at": "2026-08-25T03:23:24.000Z",
       "direction": "hold",
-      "matched_by": null,
-      "price_at_call": 80687.0298278729
+      "matched_by": "ticker",
+      "price_at_call": 0.01645389436256664
     },
     {
       "r_1d": 0.0097,
@@ -1558,7 +1558,7 @@
       "post_id": "2092357993560252908",
       "price_id": "coingecko:spacex-robinhood-tokenized-stock",
       "called_at": "2026-08-25T21:06:34.000Z",
-      "direction": "hold",
+      "direction": "buy",
       "matched_by": "symbol",
       "price_at_call": 137.83539442246408
     },
@@ -1576,19 +1576,6 @@
       "price_at_call": 0.000013579759473029679
     },
     {
-      "r_1d": null,
-      "r_7d": null,
-      "r_30d": null,
-      "symbol": null,
-      "ticker": "CYBERSECURITY",
-      "post_id": "2115920436399870078",
-      "price_id": null,
-      "called_at": "2026-10-29T21:35:18.000Z",
-      "direction": "buy",
-      "matched_by": null,
-      "price_at_call": null
-    },
-    {
       "r_1d": 0,
       "r_7d": 0.1988,
       "r_30d": null,
@@ -1597,17 +1584,17 @@
       "post_id": "2123949893014388933",
       "price_id": "stock:NVDA",
       "called_at": "2026-11-21T01:21:30.000Z",
-      "direction": "hold",
+      "direction": "buy",
       "matched_by": "stock",
       "price_at_call": 125.52999877929688
     }
   ],
   "hold_pairs": 9,
-  "calls_total": 121,
-  "computed_at": "2026-11-30T13:44:56.691Z",
+  "calls_total": 120,
+  "computed_at": "2026-12-01T05:55:27.195Z",
   "by_direction": {
-    "buy": 78,
-    "hold": 23,
+    "buy": 79,
+    "hold": 21,
     "sell": 20
   },
   "calls_priced": 53,
