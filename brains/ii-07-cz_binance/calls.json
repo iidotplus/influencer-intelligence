@@ -770,6 +770,16 @@
     "url": "https://x.com/cz_binance/status/2071231045379477985"
   },
   {
+    "date": "2026-11-02",
+    "ticker": "BNB",
+    "chain": null,
+    "address": null,
+    "direction": "hold",
+    "quote": "Binance holds crypto, for the long term.",
+    "post_id": "2117303255499968865",
+    "url": "https://x.com/cz_binance/status/2117303255499968865"
+  },
+  {
     "date": "2026-11-15",
     "ticker": "BTC",
     "chain": null,

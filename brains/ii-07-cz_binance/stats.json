@@ -9,16 +9,16 @@
   ],
   "horizons": {
     "1d": {
-      "n": 77,
-      "hit_rate": 0.4286,
+      "n": 78,
+      "hit_rate": 0.4231,
       "mean_return": -0.0079,
       "median_return": -0.0062
     },
     "7d": {
-      "n": 77,
-      "hit_rate": 0.4805,
-      "mean_return": 0.0129,
-      "median_return": -0.0128
+      "n": 78,
+      "hit_rate": 0.4744,
+      "mean_return": 0.0125,
+      "median_return": -0.0136
     },
     "30d": {
       "n": 76,
@@ -1030,6 +1030,19 @@
       "price_at_call": 60007.591905293164
     },
     {
+      "r_1d": -0.0065,
+      "r_7d": -0.0212,
+      "r_30d": null,
+      "symbol": null,
+      "ticker": "BNB",
+      "post_id": "2117303255499968865",
+      "price_id": "coingecko:binancecoin",
+      "called_at": "2026-11-02T17:10:08.000Z",
+      "direction": "hold",
+      "matched_by": null,
+      "price_at_call": 702.1157317438759
+    },
+    {
       "r_1d": -0.0066,
       "r_7d": -0.0571,
       "r_30d": null,
@@ -1044,14 +1057,14 @@
     }
   ],
   "hold_pairs": 0,
-  "calls_total": 78,
-  "computed_at": "2026-11-30T13:42:59.830Z",
+  "calls_total": 79,
+  "computed_at": "2026-12-01T05:53:52.412Z",
   "by_direction": {
     "buy": 25,
-    "hold": 52,
+    "hold": 53,
     "sell": 1
   },
-  "calls_priced": 77,
+  "calls_priced": 78,
   "price_source": "DefiLlama coins API, small coins found on DexScreener (+ GeckoTerminal); Yahoo Finance (stocks, ETFs, metals)",
   "median_hold_days": null
 }
