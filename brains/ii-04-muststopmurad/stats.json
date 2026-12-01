@@ -9,22 +9,22 @@
   ],
   "horizons": {
     "1d": {
-      "n": 143,
-      "hit_rate": 0.5664,
-      "mean_return": 0.0673,
-      "median_return": 0.0081
+      "n": 141,
+      "hit_rate": 0.5603,
+      "mean_return": 0.0657,
+      "median_return": 0.0076
     },
     "7d": {
-      "n": 143,
-      "hit_rate": 0.4895,
-      "mean_return": 0.2205,
-      "median_return": -0.0026
+      "n": 140,
+      "hit_rate": 0.4929,
+      "mean_return": 0.2252,
+      "median_return": -0.0012
     },
     "30d": {
-      "n": 136,
-      "hit_rate": 0.4706,
-      "mean_return": 0.8155,
-      "median_return": -0.0263
+      "n": 135,
+      "hit_rate": 0.4741,
+      "mean_return": 0.8222,
+      "median_return": -0.0244
     }
   },
   "per_call": [
@@ -211,17 +211,17 @@
       "price_at_call": 17028.13
     },
     {
-      "r_1d": 0.2647,
-      "r_7d": 0.2772,
-      "r_30d": -0.1639,
+      "r_1d": null,
+      "r_7d": null,
+      "r_30d": null,
       "symbol": null,
       "ticker": "MILADY",
       "post_id": "1656285413143904256",
-      "price_id": "ethereum:0x227c7DF69D3ed1ae7574A1a7685fDEd90292EB48",
+      "price_id": null,
       "called_at": "2023-05-10T13:09:49.000Z",
       "direction": "buy",
-      "matched_by": "ticker",
-      "price_at_call": 6978.93
+      "matched_by": null,
+      "price_at_call": null
     },
     {
       "r_1d": -0.032,
@@ -321,10 +321,10 @@
       "symbol": null,
       "ticker": "YE",
       "post_id": "1753099496228352129",
-      "price_id": "coingecko:kanye",
+      "price_id": "solana:CQSPU12VppGZB7LeRkEaKzrRBzvo1LyA9mR2ydiwKHaL",
       "called_at": "2024-02-01T16:54:25.000Z",
       "direction": "buy",
-      "matched_by": "symbol",
+      "matched_by": "ticker",
       "price_at_call": 0.098369
     },
     {
@@ -1771,19 +1771,6 @@
       "price_at_call": 0.44136500944585555
     },
     {
-      "r_1d": 0.0791,
-      "r_7d": -0.1157,
-      "r_30d": -0.1539,
-      "symbol": null,
-      "ticker": "SPX6900",
-      "post_id": "2106118634271875534",
-      "price_id": "coingecko:spx6900",
-      "called_at": "2026-10-02T20:26:26.000Z",
-      "direction": "buy",
-      "matched_by": null,
-      "price_at_call": 0.41605025242500143
-    },
-    {
       "r_1d": -0.086,
       "r_7d": -0.2078,
       "r_30d": -0.1692,
@@ -1810,6 +1797,19 @@
       "price_at_call": 0.3629814611582672
     },
     {
+      "r_1d": -0.075,
+      "r_7d": -0.0019,
+      "r_30d": -0.2235,
+      "symbol": null,
+      "ticker": "SPX6900",
+      "post_id": "2113660045653094881",
+      "price_id": "coingecko:spx6900",
+      "called_at": "2026-10-23T15:53:19.000Z",
+      "direction": "buy",
+      "matched_by": null,
+      "price_at_call": 0.3652167285983706
+    },
+    {
       "r_1d": -0.0356,
       "r_7d": -0.0006,
       "r_30d": -0.2223,
@@ -1818,7 +1818,7 @@
       "post_id": "2113721448845992357",
       "price_id": "coingecko:spx6900",
       "called_at": "2026-10-23T19:57:19.000Z",
-      "direction": "hold",
+      "direction": "buy",
       "matched_by": null,
       "price_at_call": 0.36137104503312184
     },
@@ -1875,19 +1875,6 @@
       "price_at_call": 0.35888562542978797
     },
     {
-      "r_1d": -0.0719,
-      "r_7d": -0.0596,
-      "r_30d": null,
-      "symbol": null,
-      "ticker": "SPX6900",
-      "post_id": "2118253083469967836",
-      "price_id": "coingecko:spx6900",
-      "called_at": "2026-11-05T08:04:24.000Z",
-      "direction": "buy",
-      "matched_by": null,
-      "price_at_call": 0.373130235
-    },
-    {
       "r_1d": 0.0214,
       "r_7d": -0.0414,
       "r_30d": null,
@@ -1896,22 +1883,9 @@
       "post_id": "2118777089344319766",
       "price_id": "coingecko:spx6900",
       "called_at": "2026-11-06T18:46:37.000Z",
-      "direction": "hold",
-      "matched_by": null,
-      "price_at_call": 0.35483770825
-    },
-    {
-      "r_1d": -0.0234,
-      "r_7d": -0.0947,
-      "r_30d": null,
-      "symbol": null,
-      "ticker": "SPX6900",
-      "post_id": "2118982318811439573",
-      "price_id": "coingecko:spx6900",
-      "called_at": "2026-11-07T08:22:08.000Z",
       "direction": "buy",
       "matched_by": null,
-      "price_at_call": 0.36346443949999996
+      "price_at_call": 0.35483770825
     },
     {
       "r_1d": 0.0488,
@@ -1922,7 +1896,7 @@
       "post_id": "2120169260961906851",
       "price_id": "coingecko:spx6900",
       "called_at": "2026-11-10T14:58:37.000Z",
-      "direction": "hold",
+      "direction": "buy",
       "matched_by": null,
       "price_at_call": 0.35822499975
     },
@@ -1961,12 +1935,12 @@
       "post_id": "2123861406655357176",
       "price_id": "coingecko:spx6900",
       "called_at": "2026-11-20T19:29:53.000Z",
-      "direction": "hold",
+      "direction": "buy",
       "matched_by": null,
       "price_at_call": 0.25420069725
     },
     {
-      "r_1d": null,
+      "r_1d": -0.0292,
       "r_7d": null,
       "r_30d": null,
       "symbol": null,
@@ -1977,17 +1951,30 @@
       "direction": "buy",
       "matched_by": null,
       "price_at_call": 0.272345119
+    },
+    {
+      "r_1d": null,
+      "r_7d": null,
+      "r_30d": null,
+      "symbol": null,
+      "ticker": "SPX6900",
+      "post_id": "2127489480630096320",
+      "price_id": "coingecko:spx6900",
+      "called_at": "2026-11-30T19:46:33.000Z",
+      "direction": "hold",
+      "matched_by": null,
+      "price_at_call": 0.26564681700000004
     }
   ],
   "hold_pairs": 3,
-  "calls_total": 150,
-  "computed_at": "2026-11-30T13:42:00.900Z",
+  "calls_total": 149,
+  "computed_at": "2026-12-01T05:53:11.459Z",
   "by_direction": {
-    "buy": 107,
-    "hold": 37,
+    "buy": 109,
+    "hold": 34,
     "sell": 6
   },
-  "calls_priced": 144,
+  "calls_priced": 142,
   "price_source": "DefiLlama coins API, small coins found on DexScreener (+ GeckoTerminal); Yahoo Finance (stocks, ETFs, metals)",
   "median_hold_days": 190
 }

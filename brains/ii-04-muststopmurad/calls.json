@@ -1340,16 +1340,6 @@
     "url": "https://x.com/MustStopMurad/status/2105752918020300964"
   },
   {
-    "date": "2026-10-02",
-    "ticker": "SPX6900",
-    "chain": null,
-    "address": null,
-    "direction": "buy",
-    "quote": "Gradually, then suddenly. SPX6900",
-    "post_id": "2106118634271875534",
-    "url": "https://x.com/MustStopMurad/status/2106118634271875534"
-  },
-  {
     "date": "2026-10-05",
     "ticker": "SPX6900",
     "chain": null,
@@ -1365,7 +1355,7 @@
     "chain": null,
     "address": null,
     "direction": "hold",
-    "quote": "You literally have no choice but to 1) stop trading 2) believe in something 3) diamondhand HODL 4) community-build 5) persist forever",
+    "quote": "1) stop trading 2) believe in something 3) diamondhand HODL 4) community-build 5) persist forever",
     "post_id": "2109721885449859449",
     "url": "https://x.com/MustStopMurad/status/2109721885449859449"
   },
@@ -1374,7 +1364,17 @@
     "ticker": "SPX6900",
     "chain": null,
     "address": null,
-    "direction": "hold",
+    "direction": "buy",
+    "quote": "spx6900 isn't even \"Bitcoin in 2015\" early. spx6900 is \"Bitcoin in 2011\" early.",
+    "post_id": "2113660045653094881",
+    "url": "https://x.com/MustStopMurad/status/2113660045653094881"
+  },
+  {
+    "date": "2026-10-23",
+    "ticker": "SPX6900",
+    "chain": null,
+    "address": null,
+    "direction": "buy",
     "quote": "SPX6900 will hit $69,000 per coin.",
     "post_id": "2113721448845992357",
     "url": "https://x.com/MustStopMurad/status/2113721448845992357"
@@ -1420,41 +1420,21 @@
     "url": "https://x.com/MustStopMurad/status/2116509776335274481"
   },
   {
-    "date": "2026-11-05",
-    "ticker": "SPX6900",
-    "chain": null,
-    "address": null,
-    "direction": "buy",
-    "quote": "Taking 10 hours of your time to sit down and delve deep into spx6900 and its community is akin to taking 10 hours of your time to understand bitcoin in 2011-201",
-    "post_id": "2118253083469967836",
-    "url": "https://x.com/MustStopMurad/status/2118253083469967836"
-  },
-  {
     "date": "2026-11-06",
     "ticker": "SPX6900",
     "chain": null,
     "address": null,
-    "direction": "hold",
+    "direction": "buy",
     "quote": "At some point, people with 14,500 SPX6900 coins will be Billionaires.",
     "post_id": "2118777089344319766",
     "url": "https://x.com/MustStopMurad/status/2118777089344319766"
-  },
-  {
-    "date": "2026-11-07",
-    "ticker": "SPX6900",
-    "chain": null,
-    "address": null,
-    "direction": "buy",
-    "quote": "spx6900 is a better investment.",
-    "post_id": "2118982318811439573",
-    "url": "https://x.com/MustStopMurad/status/2118982318811439573"
   },
   {
     "date": "2026-11-10",
     "ticker": "SPX6900",
     "chain": null,
     "address": null,
-    "direction": "hold",
+    "direction": "buy",
     "quote": "I am extremely bullish on SPX6900",
     "post_id": "2120169260961906851",
     "url": "https://x.com/MustStopMurad/status/2120169260961906851"
@@ -1484,7 +1464,7 @@
     "ticker": "SPX6900",
     "chain": null,
     "address": null,
-    "direction": "hold",
+    "direction": "buy",
     "quote": "SPX6900 will be the first ever memecoin to reach a market capitalization of a Trillion Dollars. Mark my words.",
     "post_id": "2123861406655357176",
     "url": "https://x.com/MustStopMurad/status/2123861406655357176"
@@ -1495,8 +1475,18 @@
     "chain": null,
     "address": null,
     "direction": "buy",
-    "quote": "look into \"spx6900\" it's a Tokenized Movement aiming to FLIP THE ENTIRE STOCK MARKET.",
+    "quote": "look into SPX6900 Existing human-crafted tech protocols will soon not be able to compete against AI when it comes to building maximally \"eff",
     "post_id": "2127057805039296936",
     "url": "https://x.com/MustStopMurad/status/2127057805039296936"
+  },
+  {
+    "date": "2026-11-30",
+    "ticker": "SPX6900",
+    "chain": null,
+    "address": null,
+    "direction": "hold",
+    "quote": "Crazy that spx6900 has a 262,357x to go from here.",
+    "post_id": "2127489480630096320",
+    "url": "https://x.com/MustStopMurad/status/2127489480630096320"
   }
 ]
