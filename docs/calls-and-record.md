@@ -49,4 +49,4 @@ Every coin any mind called has a page: who called it, when and at what price, wh
 
 ## Refresh
 
-The record is re-priced every week, when new posts are read (see [Weekly refresh](./how-a-mind-is-built.md#weekly-refresh)). Re-pricing alone is free: `pnpm brain:stats <handle>`.
+A Main mind's record is re-priced every week, when new posts are read (see [Weekly refresh](./how-a-mind-is-built.md#weekly-refresh)); a Community mind's record is as of its last build. Re-pricing alone is free: `pnpm brain:stats <handle>`.

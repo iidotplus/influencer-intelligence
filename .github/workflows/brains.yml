@@ -66,7 +66,7 @@ jobs:
           if [ "${{ github.event.schedule }}" = "*/10 * * * *" ] || [ "${{ github.event.inputs.command }}" = "jobs" ]; then echo "mode=jobs" >> "$GITHUB_OUTPUT";
           elif [ "${{ github.event_name }}" = "schedule" ] || [ "${{ github.event.inputs.target }}" = "all" ]; then echo "mode=all" >> "$GITHUB_OUTPUT";
           else echo "mode=list" >> "$GITHUB_OUTPUT"; fi
-      # every brain, including ones added by users (they live only in the database)
+      # every brain, including ones added by users (they live only in the database); the weekly refresh takes Main ones
       - if: steps.mode.outputs.mode == 'all'
         uses: pnpm/action-setup@v4
       - if: steps.mode.outputs.mode == 'all'
@@ -86,7 +86,8 @@ jobs:
             Q=$(curl -fsS --max-time 30 "$SITE_URL/api/jobs/pending" | jq -r '.queued // 0' || echo 1)
             if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "$Q" != "0" ]; then LIST='["jobs"]'; else LIST='[]'; fi
           elif [ "$MODE" = "all" ]; then
-            LIST=$(pnpm -s brain:list | tail -n 1)
+            # the weekly refresh is for Main minds only; a manual "all" still means every mind
+            if [ "${{ github.event_name }}" = "schedule" ]; then LIST=$(pnpm -s brain:list --main | tail -n 1); else LIST=$(pnpm -s brain:list | tail -n 1); fi
             echo "$LIST" | jq -e 'type == "array"' > /dev/null || LIST=$(grep -oE 'handle: "[^"]+"' apps/web/config/intelligences.ts | cut -d'"' -f2 | jq -R . | jq -sc .)
           else
             LIST=$(jq -nc --arg t "${{ github.event.inputs.target }}" '$t | split(",") | map(gsub("^[\\s@]+|\\s+$"; "")) | map(select(length > 0))')

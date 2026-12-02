@@ -3,7 +3,7 @@ import "server-only";
 import { type BrainFiles, NO_VIEW } from "@ii/brain-core";
 import { type Sql, db } from "@ii/db";
 
-import { type Tier, community } from "@/config/community";
+import { type Tier, community, tierOf } from "@/config/community";
 import { intelligences as config } from "@/config/intelligences";
 import { brainColor } from "@/lib/colors";
 import type { Intelligence } from "@/lib/intelligences";
@@ -64,11 +64,7 @@ export const forgetIntelligences = () => {
 };
 
 /** Main unless pinned, or added through Add by someone and under the follower line. */
-export function tierOf(r: Pick<InfluencerRow, "placement" | "added_by" | "followers">): Tier {
-  if (r.placement === "main" || r.placement === "community") return r.placement;
-  if (r.added_by == null) return "main";
-  return (r.followers ?? 0) >= community.mainFollowers ? "main" : "community";
-}
+export { tierOf };
 
 async function readIntelligences(): Promise<Intelligence[]> {
   const base: Intelligence[] = config.map((c) => ({ ...c, oneLineMind: null, postsParsed: null, postsPerDay: null, distilledAt: null, tier: "main", addedBy: null, people: 0 }));

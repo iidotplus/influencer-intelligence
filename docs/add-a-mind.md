@@ -26,7 +26,7 @@ If a build fails, it is rebuilt or the payment is refunded to the wallet that pa
 
 ## Main and Community
 
-The minds the project builds itself are the **main list**. An added mind joins the main list too if its account has **100,000 followers or more**; otherwise it goes to **Community** ([`/community`](https://ii.plus/community), and its own section in the app). Follower counts are read again every week with the posts, so a Community mind that crosses 100,000 moves up by itself. An admin can pin a mind to either list ([`apps/web/config/community.ts`](../apps/web/config/community.ts)). Community minds the project adds itself say **added by ii**.
+The minds the project builds itself are the **main list**. An added mind joins the main list too if its account has **100,000 followers or more**; otherwise it goes to **Community** ([`/community`](https://ii.plus/community), and its own section in the app). Follower counts are read again every week, so a Community mind that crosses 100,000 moves up by itself. An admin can pin a mind to either list ([`apps/web/config/community.ts`](../apps/web/config/community.ts)). Community minds the project adds itself say **added by ii**.
 
 Community minds work like any other in a chat, in groups (pick them under Community), in the tools and on the leaderboard. **All minds** asks the main list only.
 
@@ -39,4 +39,4 @@ Your minds, the people each one has answered and what you've earned are on your 
 
 ## After that
 
-An added mind is like any other: its open files are committed to [`brains/`](../brains), it is refreshed every week with its new posts, appears on the leaderboard once it has enough priced calls, and can be removed by the person it models (see [Privacy and removal](./privacy-and-removal.md)).
+An added mind is like any other: its open files are committed to [`brains/`](../brains), it appears on the leaderboard once it has enough priced calls, and it can be removed by the person it models (see [Privacy and removal](./privacy-and-removal.md)). Only Main minds are refreshed with their new posts every week; a Community mind stays as it was built until it moves up.

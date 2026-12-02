@@ -12,7 +12,7 @@
  *   pnpm brain:build   <handle|--all> --refresh       weekly: new posts → new calls (cheap model) → re-price; the brain's text is kept
  *   pnpm brain:status
  *   pnpm brain:jobs                     run paid "Add a brain" builds from the queue
- *   pnpm brain:list                     every brain's handle as JSON (for the weekly refresh)
+ *   pnpm brain:list [--main]            every brain's handle as JSON; --main: Main minds only, for the weekly refresh
  */
 import { existsSync } from "node:fs";
 import { dirname, join } from "node:path";
@@ -48,6 +48,7 @@ import {
   resolveTickers,
 } from "@ii/stats";
 
+import { tierOf } from "../apps/web/config/community";
 import { intelligences } from "../apps/web/config/intelligences";
 import { brainColor } from "../apps/web/lib/colors";
 import { LLM_PRICES, PARSE_PRICE_PER_1K_POSTS, llmPrice } from "../config/pricing";
@@ -422,8 +423,23 @@ async function main() {
     case "list": {
       await migrate(db());
       await upsertInfluencers(db(), intelligences);
-      const rows = await db()<{ handle: string }[]>`select handle from influencers where not coalesce(hidden, false) order by code`;
-      console.log(JSON.stringify(rows.map((r) => r.handle)));
+      const rows = await db()<{ id: number; handle: string; placement: string | null; added_by: number | null; followers: number | null }[]>`
+        select id, handle, placement, added_by, followers from influencers where not coalesce(hidden, false) order by code`;
+      const mainOnly = flags.has("main");
+      if (mainOnly) {
+        // Community minds get no new posts each week, only their follower count (one small request),
+        // so one that crosses the line moves up and is refreshed from then on.
+        const source = createSource();
+        for (const r of rows.filter((r) => r.placement == null && tierOf(r) === "community")) {
+          try {
+            r.followers = (await source.profile(r.handle)).followers;
+            await db()`update influencers set followers = ${r.followers}, profile_fetched_at = now() where id = ${r.id}`;
+          } catch (err) {
+            console.error(`@${r.handle}: ${(err as Error).message}`);
+          }
+        }
+      }
+      console.log(JSON.stringify(rows.filter((r) => !mainOnly || tierOf(r) === "main").map((r) => r.handle)));
       break;
     }
     default:

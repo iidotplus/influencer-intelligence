@@ -60,7 +60,7 @@ Full post texts are never exported, only post IDs and short call quotes, in line
 
 ## Weekly refresh
 
-Every Monday a GitHub Actions job ([`.github/workflows/brains.yml`](../.github/workflows/brains.yml)) reads each mind's new posts, extracts calls from them with a cheaper model, and re-prices the whole record. The brain's text stays as it was built; only calls and stats change. A second run later the same day catches anything GitHub skipped and costs almost nothing.
+Every Monday a GitHub Actions job ([`.github/workflows/brains.yml`](../.github/workflows/brains.yml)) reads each Main mind's new posts, extracts calls from them with a cheaper model, and re-prices the whole record. Community minds only get their follower count re-read, so one that reaches 100,000 moves up and is refreshed from then on. The brain's text stays as it was built; only calls and stats change. A second run later the same day catches anything GitHub skipped and costs almost nothing.
 
 ## What it costs
 
