@@ -188,7 +188,7 @@ export async function existingFor(handle: string): Promise<{ kind: "live"; handl
 export async function dispatchJobs(): Promise<boolean> {
   const token = process.env.GITHUB_DISPATCH_TOKEN;
   if (!token) return false;
-  const repo = process.env.GITHUB_REPO ?? "performerdev/influencer-intelligence";
+  const repo = process.env.GITHUB_REPO ?? "iidotplus/influencer-intelligence";
   try {
     const res = await fetch(`https://api.github.com/repos/${repo}/actions/workflows/brains.yml/dispatches`, {
       method: "POST",
