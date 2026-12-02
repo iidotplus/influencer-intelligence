@@ -40,7 +40,7 @@ Plus and [Add a mind](./add-a-mind.md) are paid in USDC on Solana, straight from
 2. Your wallet adds that key to the USDC transfer.
 3. The site finds the transfer on Solana by that key, checks it on-chain (right token, right recipient, enough USDC) and turns Plus on.
 
-Paying from an exchange or any wallet without Solana Pay works too: every checkout has its own exact amount, a few hundredths of a cent apart (for example 10.0371 USDC), and a transfer of exactly that amount after the checkout started is matched to it. Sent a different amount? Paste the transaction signature instead.
+Paying from an exchange or any wallet without Solana Pay works too: every checkout has its own exact amount, a few hundredths of a cent apart (for example 10.0371 USDC), and a transfer of exactly that amount after the checkout started is matched to it. Sent a different amount? Paste the transaction signature instead; a transfer made for another checkout (its reference or its exact amount) can't be claimed this way.
 
 The site never sees your wallet's keys. Solana is public, so the transfer and the paying address are visible on-chain to anyone.
 

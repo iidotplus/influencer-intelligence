@@ -119,7 +119,9 @@ async function findPlainTransfer(amountUsd: number, createdAt: Date): Promise<st
  * "I sent it, here's the transaction": for transfers that don't match the
  * exact amount (an exchange took its fee from it, a rounded amount). It must
  * pay the recipient at least the price, after the checkout started, and not
- * be claimed by another checkout.
+ * be claimed by another checkout, or made for one: a transfer carrying another
+ * open checkout's reference key or exact amount is that checkout's, so nobody
+ * can claim someone else's payment by pasting its signature first.
  */
 export async function claimSignature(ref: string, sig: string): Promise<{ status: "paid" | "pending" | "unknown"; error?: string; signature?: string }> {
   if (!validRef(ref)) return { status: "unknown" };
@@ -142,6 +144,10 @@ export async function claimSignature(ref: string, sig: string): Promise<{ status
   if (tx.time && tx.time < Math.floor(new Date(p.created_at).getTime() / 1000) - 600) return { status: "pending", error: "That transaction is older than this checkout." };
   // the base price (10, not 10.0371): the unique tail only exists for automatic matching
   if (tx.units < toUnits(Math.floor(Number(p.amount_usd)))) return { status: "pending", error: `That transaction sent ${Number(tx.units) / 1e6} USDC; this checkout needs ${Math.floor(Number(p.amount_usd))}.` };
+  const open = await db<{ reference: string; amount_usd: string }[]>`
+    select reference, amount_usd from payments where id <> ${p.id} and status <> 'paid' and created_at > now() - interval '7 days'`;
+  if (open.some((o) => tx.keys.includes(o.reference) || toUnits(Number(o.amount_usd)) === tx.units))
+    return { status: "pending", error: "That transaction was made for another checkout." };
   return markPaid(p, sig);
 }
 

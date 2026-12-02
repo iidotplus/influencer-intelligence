@@ -56,7 +56,10 @@ export function transferUrl(reference: string, amountUsd: number, message: strin
 }
 
 type TokenBalance = { accountIndex: number; mint: string; owner?: string; uiTokenAmount: { amount: string } };
-type ParsedTx = { meta: { err: unknown; preTokenBalances?: TokenBalance[]; postTokenBalances?: TokenBalance[] } | null };
+type ParsedTx = {
+  meta: { err: unknown; preTokenBalances?: TokenBalance[]; postTokenBalances?: TokenBalance[] } | null;
+  transaction?: { message?: { accountKeys?: ({ pubkey: string } | string)[] } };
+};
 
 /**
  * Find a confirmed transaction that carries `reference` and moved at least
@@ -89,7 +92,8 @@ const recipientDelta = (tx: ParsedTx): bigint => {
 export const toUnits = (amountUsd: number) => BigInt(Math.round(amountUsd * 10 ** payments.decimals));
 export const validSignature = (s: string) => /^[1-9A-HJ-NP-Za-km-z]{64,90}$/.test(s);
 
-export type Incoming = { signature: string; units: bigint; time: number };
+/** `keys`: every account the transaction touches, so a checkout's reference key can be spotted in it. */
+export type Incoming = { signature: string; units: bigint; time: number; keys: string[] };
 
 // a confirmed transaction never changes, so what it paid us is cached for the life of the instance
 const seen = new Map<string, Incoming | null>();
@@ -100,7 +104,8 @@ export async function receivedIn(signature: string): Promise<Incoming | null> {
   const tx = await rpc<(ParsedTx & { blockTime?: number | null }) | null>("getTransaction", [signature, { commitment: "confirmed", maxSupportedTransactionVersion: 0, encoding: "jsonParsed" }]);
   if (!tx) return null; // not found yet: don't cache, it may still land
   const units = tx.meta && !tx.meta.err ? recipientDelta(tx) : 0n;
-  const r = units > 0n ? { signature, units, time: tx.blockTime ?? 0 } : null;
+  const keys = (tx.transaction?.message?.accountKeys ?? []).map((k) => (typeof k === "string" ? k : k.pubkey));
+  const r = units > 0n ? { signature, units, time: tx.blockTime ?? 0, keys } : null;
   if (seen.size > 5000) seen.clear();
   seen.set(signature, r);
   return r;
