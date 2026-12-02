@@ -13,7 +13,7 @@ export default function Privacy() {
       </Section>
       <Section title="Your chats">
         <p>
-          Questions you ask and the answers are stored so you can reopen your chats and so usage can be measured. Free accounts see the last 7 days in their history; Plus sees everything. Answers you share get a public page at a random link — only the question and answer on it, not your account.
+          Questions you ask and the answers are stored so you can reopen your chats and so usage can be measured. Free accounts see the last 7 days in their history; Plus sees everything. Answers you share get a public page at a random link — only the question and answer on it, not your account. A photo you attach to a question is not stored: it is described in text, and only that description is kept with your question.
         </p>
       </Section>
       <Section title="Usage and abuse limits">
@@ -31,7 +31,7 @@ export default function Privacy() {
       </Section>
       <Section title="Who else processes data">
         <ul className="list-disc space-y-1.5 pl-5 marker:text-muted">
-          <li>DeepSeek — writes the answers; your question and the brain&apos;s prompt are sent to it.</li>
+          <li>DeepSeek — writes the answers; your question and the brain&apos;s prompt are sent to it, and a photo you attach is sent once to be described.</li>
           <li>Netlify — hosts the site. Supabase — hosts the database.</li>
           <li>twitterapi.io — reads public posts to build and refresh brains.</li>
           <li>DefiLlama and DexScreener — live prices (no personal data is sent).</li>

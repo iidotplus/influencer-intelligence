@@ -8,6 +8,7 @@ The site keeps as little as it needs to work. It runs no ads, no trackers and no
 | --- | --- |
 | Your public X profile: account id, handle, display name, profile picture | Your account. No email, ever |
 | Your questions and the answers | So you can reopen your chats, and to measure usage. Free accounts see the last 7 days, Plus sees everything |
+| For a photo you attach: a text description of it, saved with your question. The photo itself is never stored | So the mind can keep talking about it |
 | A salted hash of the IP address of visitors who aren't logged in | Guest limits. The address itself is never stored |
 | The real model cost of each answer | Session limits are measured in it |
 | A payment's reference key and transaction signature | To match a payment to its checkout |
@@ -19,7 +20,7 @@ Shared answers are public at a random link and show only the question and the an
 
 ## Who processes data
 
-- **DeepSeek** writes the answers: your question and the mind's brain are sent to it.
+- **DeepSeek** writes the answers: your question and the mind's brain are sent to it. A photo you attach is sent to it once, to be described.
 - **Netlify** hosts the site. **Supabase** hosts the Postgres database.
 - **twitterapi.io** reads public posts to build and refresh minds.
 - **DefiLlama, DexScreener, GeckoTerminal, CoinGecko, Yahoo Finance, Stooq and RugCheck** provide prices and coin data. No personal data is sent to them.

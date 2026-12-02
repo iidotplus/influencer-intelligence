@@ -5,19 +5,20 @@ This page follows one question from the chat box to the answer ([`apps/web/app/a
 ## One question, step by step
 
 1. **Limits.** The site checks that you may ask: guests get one message a day, logged-in users spend a session budget (see [Accounts, limits and Plus](./accounts-and-plus.md)). There is also a daily ceiling on what the whole site spends on the model.
-2. **History.** The last 16 messages of the chat are loaded from the database, never from the browser, and only from your own chats.
-3. **The brain.** The mind's brain (see [How a mind is built](./how-a-mind-is-built.md#4-brain-assemble-the-prompt)) is the system prompt. It is identical for every message, so the provider's prompt cache applies and long brains stay cheap.
-4. **What is attached to this turn only:**
-   - **Calls on record.** For every ticker you mention (or mentioned in the previous question), the mind's complete list of calls on it, with quotes.
+2. **A photo, if you sent one.** Logged-in users can attach a photo (a chart, a screenshot of a post). The browser shrinks it, a vision model (DeepSeek `deepseek-flash`) describes it in text, and that description is added to your question: the mind itself never sees images. The photo is not stored, only its description; its cost counts toward your session like the answer's.
+3. **History.** The last 16 messages of the chat are loaded from the database, never from the browser, and only from your own chats.
+4. **The brain.** The mind's brain (see [How a mind is built](./how-a-mind-is-built.md#4-brain-assemble-the-prompt)) is the system prompt. It is identical for every message, so the provider's prompt cache applies and long brains stay cheap.
+5. **What is attached to this turn only:**
+   - **Calls on record.** For every ticker you mention or your photo shows (or mentioned in the previous question), the mind's complete list of calls on it, with quotes.
    - **Live data.** What the brain can't know from its posts: prices right now, and what the person posted since the brain was built (cached for 2 hours). Both are labelled as live data. If a lookup fails, the block is simply left out.
    - **Cards.** A short list of live cards the mind may place in its answer.
-5. **The answer** streams back word by word.
-6. **Checks after the answer:**
+6. **The answer** streams back word by word.
+7. **Checks after the answer:**
    - A verdict line is read off the end (see below).
    - Every `[post:ID]` the answer cites is resolved to a real post. Only posts this brain really contains survive: a call, an example, or a post cited in its mind or rules.
    - The answer is stored with the brain version that wrote it and its real cost.
 
-If the same first question was asked of the same brain version within the last hour, the stored answer is reused instead of asking the model again.
+If the same first question (without a photo) was asked of the same brain version within the last hour, the stored answer is reused instead of asking the model again.
 
 ## The rules a mind follows
 
@@ -65,4 +66,4 @@ Each is one model call. Everything the mind says is checked against its brain be
 
 ## Sharing an answer
 
-Any answer can be shared as a public page at a random link (`/s/<id>`). The page shows only the question and the answer, never the account that asked. Posting the link on X earns a free 2-hour session, once a day.
+Any answer can be shared as a public page at a random link (`/s/<id>`). The page shows only the question and the answer, never the account that asked, and never a photo's description. Posting the link on X earns a free 2-hour session, once a day.

@@ -4,6 +4,7 @@ import { randomBytes } from "node:crypto";
 
 import { plans } from "@/config/plans";
 import { stripCards } from "@/lib/cards";
+import { splitPhoto } from "@/lib/photo";
 
 import { type User, isPlus } from "./auth";
 import { sql } from "./data";
@@ -73,7 +74,8 @@ export async function loadShare(id: string, countView = false): Promise<SharedAn
     id: r.id,
     handle: r.handle,
     code: r.code,
-    question: q?.content ?? null,
+    // a question sent with a photo shows its text only; the photo's description stays private
+    question: q ? splitPhoto(q.content).text || "(sent a photo)" : null,
     // the share page has no cards: their tags go
     answer: stripCards(r.content),
     verdict: r.verdict,

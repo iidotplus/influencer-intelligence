@@ -269,7 +269,7 @@ export async function latestQuestions(limit = 8): Promise<{ q: string; code: str
       from messages m
       join lateral (select influencer_id from messages a where a.chat_id = m.chat_id and a.role = 'assistant' and a.id > m.id order by a.id limit 1) a on true
       join influencers i on i.id = a.influencer_id
-      where m.role = 'user' and length(m.content) between 8 and 120
+      where m.role = 'user' and length(m.content) between 8 and 120 and m.content not like '%[Photo attached:%'
       order by m.created_at desc limit ${limit}`;
   } catch {
     return [];

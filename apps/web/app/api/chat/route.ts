@@ -1,11 +1,13 @@
 import { type ChatMessage, OpenAICompatibleLLM, mentionedTickers, tickerContext } from "@ii/brain-core";
 import { recordSpend } from "@ii/db";
 
+import { withPhoto } from "@/lib/photo";
 import { charge, gate } from "@/lib/server/auth";
 import { loadBrain, resolveReferences, sql } from "@/lib/server/data";
 import { SSE_HEADERS, VERDICT, clientHash, json } from "@/lib/server/http";
 import { liveContext } from "@/lib/server/live";
 import { logError, noteSpend, overBudget } from "@/lib/server/ops";
+import { describePhoto, isPhoto } from "@/lib/server/photo";
 
 // Per turn, not in the brain: the site draws these from its own data (lib/cards.ts), the model only places them.
 const CARDS = `=== CARDS ===
@@ -17,6 +19,10 @@ The site can draw live cards inside your answer. When one really helps, put its 
 [[rule:entry|exit|sizing|risk|hold|averaging]] your written rules on that, with the posts
 At most two tags. None for small talk. If you're asked for a chart, a graph, a table or numbers, use a tag; never say you can't draw charts.`;
 
+// Only on a turn that came with a photo.
+const PHOTO_NOTE = `=== PHOTO ===
+The person attached a photo. You can't see it; the bracketed text after their question is the site's description of it. Talk about it as something they showed you, in your own voice. Don't mention the description.`;
+
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 // Netlify streams up to 60s; one intelligence's answer fits well inside that.
@@ -24,7 +30,7 @@ export const maxDuration = 60;
 
 const HISTORY_TURNS = 16;
 
-type Body = { handle?: string; chatId?: string | null; message?: string };
+type Body = { handle?: string; chatId?: string | null; message?: string; photo?: string | null };
 
 export async function POST(req: Request) {
   let body: Body;
@@ -35,7 +41,9 @@ export async function POST(req: Request) {
   }
   const message = String(body.message ?? "").trim();
   const handle = String(body.handle ?? "").replace(/^@/, "");
-  if (!handle || !message) return json({ error: "Both handle and message are required." }, 400);
+  const photo = body.photo ?? null;
+  if (photo != null && !isPhoto(photo)) return json({ error: "That photo didn't come through. Try a JPG or PNG under 3 MB." }, 400);
+  if (!handle || (!message && !photo)) return json({ error: "Both handle and message are required." }, 400);
   if (message.length > 1000) return json({ error: "Keep questions under 1,000 characters." }, 400);
 
   const brain = await loadBrain(handle);
@@ -51,6 +59,28 @@ export async function POST(req: Request) {
   const g = await gate(client);
   if (!g.ok) return json(g.body, g.status);
   const { user, usage } = g;
+  if (photo && !user) return json({ error: "Log in with X to send photos — it's free.", reason: "login" }, 401);
+
+  // A photo is described in text first (the mind can't see images); the photo itself is not kept.
+  let seen = "";
+  let photoCost = 0;
+  if (photo) {
+    try {
+      const d = await describePhoto(photo, message);
+      photoCost = d.usage.costUsd;
+      noteSpend(photoCost);
+      await recordSpend(db, { influencerId: brain.influencerId, kind: "llm", units: d.usage.input + d.usage.output, usd: photoCost, meta: { step: "photo", model: d.model, ...d.usage } });
+      if (!d.text) {
+        await charge(user, photoCost);
+        return json({ error: "That photo can't be used here. Try another one." }, 400);
+      }
+      seen = d.text;
+    } catch (err) {
+      await logError("server", "/api/chat photo", err, { userId: user?.id, clientHash: client });
+      return json({ error: "Couldn't read that photo. Try again in a moment." }, 502);
+    }
+  }
+  const question = seen ? withPhoto(message, seen) : message;
 
   // Conversation: history comes from the database, never from the client — and only from your own chats.
   let chatId = body.chatId && /^[0-9a-f-]{36}$/i.test(body.chatId) ? body.chatId : null;
@@ -69,11 +99,11 @@ export async function POST(req: Request) {
     const [c] = await db<{ id: string }[]>`insert into chats (kind, influencer_ids, user_id) values ('single', ${[brain.influencerId]}, ${user?.id ?? null}) returning id`;
     chatId = c.id;
   }
-  await db`insert into messages (chat_id, role, influencer_id, content, client_hash, user_id) values (${chatId}, 'user', ${brain.influencerId}, ${message}, ${client}, ${user?.id ?? null})`;
+  await db`insert into messages (chat_id, role, influencer_id, content, client_hash, user_id) values (${chatId}, 'user', ${brain.influencerId}, ${question}, ${client}, ${user?.id ?? null})`;
   await db`update chats set updated_at = now() where id = ${chatId}`;
 
   // Identical first questions within the hour reuse the answer (same brain version).
-  const cached = history.length
+  const cached = history.length || seen
     ? null
     : (
         await db<{ content: string; verdict: string | null }[]>`
@@ -91,7 +121,7 @@ export async function POST(req: Request) {
       const send = (event: string, data: unknown) => controller.enqueue(encoder.encode(`event: ${event}\ndata: ${JSON.stringify(data)}\n\n`));
       send("meta", { chatId, brainVersion: brain.version, code: brain.code });
       let full = "";
-      let cost = 0;
+      let cost = photoCost;
       try {
         if (cached) {
           for (const piece of cached.content.match(/\S+\s*/g) ?? []) {
@@ -106,20 +136,21 @@ export async function POST(req: Request) {
           // Tickers asked about (here or in the previous question) get their complete call record attached to this turn only,
           // so big brains keep a compact ledger in the cached prompt and still answer specifics exactly.
           const lastUser = [...history].reverse().find((m) => m.role === "user")?.content ?? "";
-          let tickers = mentionedTickers(brain.files.calls, message);
+          const asked = seen ? `${message}\n${seen}` : message;
+          let tickers = mentionedTickers(brain.files.calls, asked);
           if (!tickers.length) tickers = mentionedTickers(brain.files.calls, lastUser, 3);
           const context = tickerContext(brain.files, tickers);
           // what the brain can't know: prices now, and posts since it was built
-          const live = await liveContext(brain, message);
-          const turn = [message, context, live, CARDS].filter(Boolean).join("\n\n");
+          const live = await liveContext(brain, asked);
+          const turn = [question, seen && PHOTO_NOTE, context, live, CARDS].filter(Boolean).join("\n\n");
           const messages: ChatMessage[] = [{ role: "system", content: brain.prompt }, ...history, { role: "user", content: turn }];
           for await (const ev of llm.stream(messages, { model, temperature: 0.7, maxTokens: usage.maxAnswerTokens, thinking: "disabled" })) {
             if ("delta" in ev) {
               full += ev.delta;
               send("delta", { t: ev.delta });
             } else {
-              cost = ev.usage.costUsd;
-              noteSpend(cost);
+              cost += ev.usage.costUsd;
+              noteSpend(ev.usage.costUsd);
               await recordSpend(db, { influencerId: brain.influencerId, kind: "llm", units: ev.usage.input + ev.usage.output, usd: ev.usage.costUsd, meta: { step: "chat", model, ...ev.usage } });
             }
           }

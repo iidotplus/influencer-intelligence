@@ -8,6 +8,7 @@ import { AppLink } from "@/components/ui/AppLink";
 import { site } from "@/config/site";
 import { splitCards } from "@/lib/cards";
 import { formatCount } from "@/lib/intelligences";
+import { shrinkPhoto, splitPhoto } from "@/lib/photo";
 import { normalizeRefs, stripCitations } from "@/lib/refs";
 
 import { Markdown, Sheet, TypingIndicator, type Verdict, VerdictChip } from "./bits";
@@ -57,7 +58,7 @@ type Reference = {
 };
 
 type Msg =
-  | { id: string; role: "user"; content: string }
+  | { id: string; role: "user"; content: string; image?: string }
   | { id: string; role: "assistant"; content: string; streaming: boolean; lastDelta: string; verdict: Verdict | null; refs: Reference[]; brainVersion: number | null; error?: string; messageId?: string };
 
 const VERDICT_TAIL = /\n*\s*VERDICT:?\s*[A-Z]*\.?\s*$/i;
@@ -140,6 +141,22 @@ export function ChatView({
   );
   const inputRef = useRef<HTMLTextAreaElement>(null);
   const scrollRef = useRef<HTMLDivElement>(null);
+  // a photo for the next question (shrunk in the browser; the server keeps only its description)
+  const [photo, setPhoto] = useState<string | null>(null);
+  const [photoNote, setPhotoNote] = useState<string | null>(null);
+  const fileRef = useRef<HTMLInputElement>(null);
+  const addPhoto = useCallback(
+    async (file: File | null | undefined) => {
+      if (!file) return;
+      if (!auth.me?.user) return auth.askLogin();
+      setPhotoNote(null);
+      const url = await shrinkPhoto(file);
+      if (!url) return setPhotoNote("Can't read that image. Try a JPG or PNG.");
+      setPhoto(url);
+      inputRef.current?.focus();
+    },
+    [auth],
+  );
 
   const lastAnswer = [...messages].reverse().find((m) => m.role === "assistant") as Extract<Msg, { role: "assistant" }> | undefined;
   const suggestions = useMemo(() => {
@@ -168,14 +185,17 @@ export function ChatView({
   const send = useCallback(
     async (text: string) => {
       const q = text.trim();
-      if (!q || busy || !brain) return;
+      const pic = photo;
+      if ((!q && !pic) || busy || !brain) return;
       setBusy(true);
       setInput("");
+      setPhoto(null);
+      setPhotoNote(null);
       setSuggestOffset((o) => o + 3);
       const aId = `a${Date.now()}`;
       setMessages((m) => [
         ...m,
-        { id: `u${Date.now()}`, role: "user", content: q },
+        { id: `u${Date.now()}`, role: "user", content: q, image: pic ?? undefined },
         { id: aId, role: "assistant", content: "", streaming: true, lastDelta: "", verdict: null, refs: [], brainVersion: null },
       ]);
       const patch = (fn: (m: Extract<Msg, { role: "assistant" }>) => Partial<Extract<Msg, { role: "assistant" }>>) =>
@@ -185,7 +205,7 @@ export function ChatView({
         const res = await fetch("/api/chat", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ handle, chatId, message: q }),
+          body: JSON.stringify({ handle, chatId, message: q, photo: pic }),
         });
         if (!res.ok || !res.body) {
           const j = await res.json().catch(() => ({}));
@@ -214,7 +234,7 @@ export function ChatView({
             const ev = raw.match(/^event: (\w+)/m)?.[1];
             const data = JSON.parse(raw.match(/^data: (.*)$/m)?.[1] ?? "{}");
             if (ev === "meta") {
-              if (!chatId && data.chatId) onChat?.(data.chatId, q);
+              if (!chatId && data.chatId) onChat?.(data.chatId, q || "Photo");
               setChatId(data.chatId);
               patch(() => ({ brainVersion: data.brainVersion }));
             } else if (ev === "delta") {
@@ -237,7 +257,7 @@ export function ChatView({
         requestAnimationFrame(() => inputRef.current?.focus());
       }
     },
-    [busy, brain, chatId, handle, auth, messages, maybeOffer, onChat],
+    [busy, brain, chatId, handle, auth, messages, maybeOffer, onChat, photo],
   );
 
   const openRef = (r: Reference) => {
@@ -284,7 +304,7 @@ export function ChatView({
               {messages.map((m, idx) =>
                 m.role === "user" ? (
                   <li key={m.id} className="flex justify-end">
-                    <p className="max-w-[85%] whitespace-pre-wrap rounded-panel border border-line bg-panel px-4 py-3 text-body">{m.content}</p>
+                    <UserBubble msg={m} />
                   </li>
                 ) : (
                   <li key={m.id}>
@@ -322,7 +342,7 @@ export function ChatView({
                           <ShareBar
                             messageId={m.messageId}
                             handle={handle}
-                            question={(messages.slice(0, idx).reverse().find((x) => x.role === "user")?.content as string | undefined) ?? null}
+                            question={splitPhoto(messages.slice(0, idx).reverse().find((x) => x.role === "user")?.content ?? "").text || null}
                             offer={offerFor === m.messageId}
                           />
                         )}
@@ -337,6 +357,25 @@ export function ChatView({
 
         {/* input stays on the bottom, safe-area aware */}
         <div className="border-t border-line bg-void px-gutter pb-[max(12px,env(safe-area-inset-bottom))] pt-3 lg:px-8">
+          {(photo || photoNote) && (
+            <div className="mx-auto mb-2 flex max-w-[720px] items-center gap-3">
+              {photo && (
+                <div className="relative shrink-0">
+                  {/* eslint-disable-next-line @next/next/no-img-element -- a data URL made in the browser */}
+                  <img src={photo} alt="Photo to send" className="h-16 w-16 rounded-panel border border-line object-cover" />
+                  <button
+                    type="button"
+                    onClick={() => setPhoto(null)}
+                    aria-label="Remove the photo"
+                    className="absolute -right-2 -top-2 grid h-6 w-6 place-items-center rounded-full border border-line bg-void text-xs text-particle transition-colors duration-fast hover:border-line-hover hover:text-ceramic"
+                  >
+                    ×
+                  </button>
+                </div>
+              )}
+              <p className="text-xs text-muted">{photoNote ?? "The mind gets a description of your photo. The photo itself isn't kept."}</p>
+            </div>
+          )}
           <form
             className="mx-auto flex max-w-[720px] items-end gap-2 rounded-input border border-line bg-panel p-2 transition-colors duration-fast focus-within:border-line-hover"
             onSubmit={(e) => {
@@ -344,6 +383,26 @@ export function ChatView({
               send(input);
             }}
           >
+            <input
+              ref={fileRef}
+              type="file"
+              accept="image/*"
+              className="hidden"
+              onChange={(e) => {
+                addPhoto(e.target.files?.[0]);
+                e.target.value = "";
+              }}
+            />
+            <button
+              type="button"
+              disabled={!brain || busy}
+              onClick={() => (auth.me?.user ? fileRef.current?.click() : auth.askLogin())}
+              className="grid h-10 w-10 shrink-0 place-items-center rounded-input text-particle transition-colors duration-fast hover:text-ceramic disabled:opacity-40"
+              aria-label="Attach a photo"
+              title="Attach a photo"
+            >
+              <PhotoIcon size={18} />
+            </button>
             <label htmlFor="chat-input" className="sr-only">Ask @{handle}</label>
             <textarea
               id="chat-input"
@@ -362,10 +421,17 @@ export function ChatView({
                   send(input);
                 }
               }}
-              placeholder={brain ? `Ask @${handle} anything…` : "This brain is still being distilled"}
+              onPaste={(e) => {
+                const f = Array.from(e.clipboardData.files).find((x) => x.type.startsWith("image/"));
+                if (f) {
+                  e.preventDefault();
+                  addPhoto(f);
+                }
+              }}
+              placeholder={brain ? (photo ? "Ask about this photo…" : `Ask @${handle} anything…`) : "This brain is still being distilled"}
               className="max-h-40 min-h-[40px] flex-1 resize-none bg-transparent px-2 py-2 text-body text-ceramic placeholder:text-muted focus:outline-none disabled:opacity-60"
             />
-            <button type="submit" disabled={!brain || busy || !input.trim()} className="btn-ceramic h-10 w-10 shrink-0 px-0 disabled:opacity-40" aria-label="Send">
+            <button type="submit" disabled={!brain || busy || (!input.trim() && !photo)} className="btn-ceramic h-10 w-10 shrink-0 px-0 disabled:opacity-40" aria-label="Send">
               →
             </button>
           </form>
@@ -689,5 +755,33 @@ function BrainDrawer({ handle, code, version, onClose }: { handle: string; code:
         <pre className="mt-4 overflow-x-auto whitespace-pre-wrap break-words rounded-panel border border-line bg-void p-4 font-code text-xs leading-relaxed text-particle">{body}</pre>
       )}
     </Sheet>
+  );
+}
+
+/** A question in the chat: the photo sent with it (or, from history, a note that there was one), then the text. */
+function UserBubble({ msg }: { msg: Extract<Msg, { role: "user" }> }) {
+  const { text, photo } = splitPhoto(msg.content);
+  return (
+    <div className="flex max-w-[85%] flex-col items-end gap-2">
+      {msg.image ? (
+        // eslint-disable-next-line @next/next/no-img-element -- a data URL made in the browser
+        <img src={msg.image} alt="Your photo" className="max-h-60 w-auto max-w-full rounded-panel border border-line object-contain" />
+      ) : photo ? (
+        <span title={photo} className="inline-flex items-center gap-1.5 rounded-chip border border-line px-2 py-1 font-mono text-xs text-particle">
+          <PhotoIcon /> Photo
+        </span>
+      ) : null}
+      {text && <p className="whitespace-pre-wrap rounded-panel border border-line bg-panel px-4 py-3 text-body">{text}</p>}
+    </div>
+  );
+}
+
+function PhotoIcon({ size = 14 }: { size?: number }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 16 16" fill="none" aria-hidden="true">
+      <rect x="1.5" y="2.5" width="13" height="11" rx="1.5" stroke="currentColor" strokeWidth="1.2" />
+      <circle cx="5.5" cy="6.5" r="1.3" stroke="currentColor" strokeWidth="1.2" />
+      <path d="M2 12l3.8-3.8 2.7 2.7 2-2 3.5 3.5" stroke="currentColor" strokeWidth="1.2" strokeLinejoin="round" />
+    </svg>
   );
 }

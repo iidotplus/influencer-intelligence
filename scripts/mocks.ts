@@ -96,6 +96,11 @@ const page = (list: T[], cursor: string | null) => {
 };
 
 function chat(body: any) {
+  // a photo to describe (the chat's vision step)
+  if (Array.isArray(body.messages[0]?.content)) {
+    const description = "A screenshot of a SOL/USDT 4h chart on TradingView. Last price 182.40, down 6.1% on the day. A falling wedge is drawn from 210 down to 176, with support marked at 175.";
+    return { model: body.model, choices: [{ message: { content: description } }], usage: { prompt_tokens: 1100, completion_tokens: 60, prompt_cache_hit_tokens: 0 } };
+  }
   const sys: string = body.messages.find((m: any) => m.role === "system")?.content ?? "";
   const user: string = body.messages.find((m: any) => m.role === "user")?.content ?? "";
   const usage = { prompt_tokens: Math.ceil((sys.length + user.length) / 4), completion_tokens: 400, prompt_cache_hit_tokens: 0 };

@@ -1,6 +1,7 @@
 import "server-only";
 
 import { plans } from "@/config/plans";
+import { splitPhoto } from "@/lib/photo";
 
 import { type User, isPlus } from "./auth";
 import { type Reference, loadBrain, resolveReferences, sql } from "./data";
@@ -47,7 +48,7 @@ export async function listChats(user: User): Promise<ChatSummary[]> {
       id: r.id,
       kind: kindOf(r.kind),
       handles: r.handles ?? [],
-      title: (r.title ?? "").slice(0, 140),
+      title: (splitPhoto(r.title ?? "").text || (r.title ? "Photo" : "")).slice(0, 140),
       messages: r.n,
       updatedAt: new Date(r.updated_at).toISOString(),
     }));

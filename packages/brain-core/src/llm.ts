@@ -119,6 +119,17 @@ export class OpenAICompatibleLLM implements LLM {
     }
   }
 
+  /** One image (a data: URL) and a prompt → text. Needs a model that takes images (DeepSeek: deepseek-flash). */
+  async see(image: string, prompt: string, opts: CompleteOptions = {}) {
+    const body = {
+      ...this.body([], opts, false),
+      messages: [{ role: "user", content: [{ type: "image_url", image_url: { url: image } }, { type: "text", text: wellFormed(prompt) }] }],
+    };
+    const res = await this.post(body);
+    const j = (await res.json()) as any;
+    return { text: String(j.choices?.[0]?.message?.content ?? "").trim(), usage: this.usage(body.model, j.usage), model: body.model };
+  }
+
   async *stream(messages: ChatMessage[], opts: CompleteOptions = {}) {
     const body = this.body(messages, opts, true);
     const res = await this.post(body);
