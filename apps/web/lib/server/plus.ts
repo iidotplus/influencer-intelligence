@@ -68,7 +68,8 @@ export async function checkoutInfo(ref: string): Promise<CheckoutInfo | null> {
     token: payments.token,
     mint: payments.mint,
     decimals: payments.decimals,
-    recipient: p.recipient,
+    // an unpaid checkout always pays the current wallet (the one settle() checks)
+    recipient: p.status === "paid" ? p.recipient : payments.recipient,
     url: transferUrl(ref, amount, label),
     handle: p.handle,
     status: p.status,

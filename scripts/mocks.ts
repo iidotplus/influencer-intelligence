@@ -270,7 +270,7 @@ export const api = createServer(async (req, res) => {
     if (b.method === "getTransaction" && String(b.params[0]).startsWith("MockPay")) {
       const p = plainSends.find((x) => x.signature === b.params[0]);
       if (!p) return ok(null);
-      const owner = process.env.NEXT_PUBLIC_PLUS_RECIPIENT || "H1Gck5JTfM4T67jQ1Q5hgRFBRgqbLGNrVVGDXc8t7bqz";
+      const owner = process.env.NEXT_PUBLIC_PLUS_RECIPIENT || "9WxJgtYLQ5agojihJANCaKQ3uHwGU3qpwqpCXZ9YcPyq";
       const mint = "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v";
       return ok({
         blockTime: p.time,
@@ -282,7 +282,7 @@ export const api = createServer(async (req, res) => {
       });
     }
     if (b.method === "getTransaction") {
-      const owner = process.env.NEXT_PUBLIC_PLUS_RECIPIENT || "H1Gck5JTfM4T67jQ1Q5hgRFBRgqbLGNrVVGDXc8t7bqz";
+      const owner = process.env.NEXT_PUBLIC_PLUS_RECIPIENT || "9WxJgtYLQ5agojihJANCaKQ3uHwGU3qpwqpCXZ9YcPyq";
       const mint = "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v";
       const units = [...paidRefs].find(([ref]) => b.params[0] === `sig-${ref.slice(0, 8)}`)?.[1] ?? 10_000_000;
       return ok({

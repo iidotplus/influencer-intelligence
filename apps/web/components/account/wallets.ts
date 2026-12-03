@@ -118,10 +118,13 @@ export async function payWith(wallet: Wallet, co: Checkout, rpcUrl: string): Pro
   const need = BigInt(Math.round(co.amount * 10 ** co.decimals));
   if (!bal || BigInt(bal.value.amount) < need) throw new Error(`NO_USDC:${bal?.value.uiAmountString ?? "0"}`);
 
-  const ix = spl.createTransferCheckedInstruction(from, mint, spl.getAssociatedTokenAddressSync(mint, to, true), owner, need, co.decimals);
+  const toAccount = spl.getAssociatedTokenAddressSync(mint, to, true);
+  // the receiving USDC account may not exist yet (a fresh wallet): create it if missing, a no-op otherwise
+  const open = spl.createAssociatedTokenAccountIdempotentInstruction(owner, toAccount, to, mint);
+  const ix = spl.createTransferCheckedInstruction(from, mint, toAccount, owner, need, co.decimals);
   ix.keys.push({ pubkey: new PublicKey(co.reference), isSigner: false, isWritable: false });
   const { blockhash } = await connection.getLatestBlockhash();
-  const tx = new Transaction({ feePayer: owner, recentBlockhash: blockhash }).add(ix);
+  const tx = new Transaction({ feePayer: owner, recentBlockhash: blockhash }).add(open, ix);
 
   if (wallet.std && account) {
     const chain = wallet.std.chains.includes(CHAIN) ? CHAIN : wallet.std.chains.find((c) => c.startsWith("solana:")) ?? CHAIN;
