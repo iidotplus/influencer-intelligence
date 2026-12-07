@@ -9,22 +9,22 @@
   ],
   "horizons": {
     "1d": {
-      "n": 35,
-      "hit_rate": 0.6857,
-      "mean_return": 0.145,
+      "n": 34,
+      "hit_rate": 0.6765,
+      "mean_return": 0.146,
       "median_return": 0.024
     },
     "7d": {
-      "n": 35,
-      "hit_rate": 0.5714,
-      "mean_return": 0.2326,
-      "median_return": 0.0204
+      "n": 34,
+      "hit_rate": 0.5882,
+      "mean_return": 0.2418,
+      "median_return": 0.0225
     },
     "30d": {
-      "n": 35,
-      "hit_rate": 0.4571,
-      "mean_return": 0.1577,
-      "median_return": -0.0821
+      "n": 34,
+      "hit_rate": 0.4706,
+      "mean_return": 0.1791,
+      "median_return": -0.0718
     }
   },
   "per_call": [
@@ -380,17 +380,17 @@
       "price_at_call": null
     },
     {
-      "r_1d": 0.114,
-      "r_7d": -0.0784,
-      "r_30d": -0.5712,
+      "r_1d": null,
+      "r_7d": null,
+      "r_30d": null,
       "symbol": null,
       "ticker": "WDOG",
       "post_id": "1837980394957762931",
-      "price_id": "solana:GYKmdfcUmZVrqfcH1g579BGjuzSRijj3LBuwv79rpump",
+      "price_id": null,
       "called_at": "2024-09-22T22:20:48.000Z",
       "direction": "buy",
-      "matched_by": "ticker",
-      "price_at_call": 0.01639551
+      "matched_by": null,
+      "price_at_call": null
     },
     {
       "r_1d": null,
@@ -633,10 +633,10 @@
       "symbol": null,
       "ticker": "CUPSEY",
       "post_id": "1858954678219776231",
-      "price_id": "coingecko:cupsey",
+      "price_id": "solana:5PsnNwPmMtsGZgG6ZqMoDJJi28BR5xpAotXHHiQhpump",
       "called_at": "2024-11-19T19:25:07.000Z",
       "direction": "buy",
-      "matched_by": "symbol",
+      "matched_by": "ticker",
       "price_at_call": 0.00607943
     },
     {
@@ -902,13 +902,13 @@
   ],
   "hold_pairs": 0,
   "calls_total": 67,
-  "computed_at": "2026-12-01T05:52:59.684Z",
+  "computed_at": "2026-12-07T13:31:38.415Z",
   "by_direction": {
     "buy": 49,
     "hold": 14,
     "sell": 4
   },
-  "calls_priced": 35,
+  "calls_priced": 34,
   "price_source": "DefiLlama coins API, small coins found on DexScreener (+ GeckoTerminal); Yahoo Finance (stocks, ETFs, metals)",
   "median_hold_days": null
 }

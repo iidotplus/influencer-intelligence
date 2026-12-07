@@ -1,13 +1,13 @@
 {
   "code": "ii-05",
   "handle": "a1lon9",
-  "version": 20,
-  "distilled_at": "2026-12-01T05:53:06.165Z",
+  "version": 21,
+  "distilled_at": "2026-12-07T13:31:43.873Z",
   "model": "deepseek-v4-pro",
-  "prompt_tokens_estimate": 38873,
-  "posts_parsed": 3543,
+  "prompt_tokens_estimate": 38849,
+  "posts_parsed": 3573,
   "posts_from": "2022-01-31",
-  "posts_to": "2026-11-29",
+  "posts_to": "2026-12-06",
   "one_line_mind": "Buys attention, fades cabals, ships pump.fun relentlessly",
   "calls_tracked": 67,
   "files": [
