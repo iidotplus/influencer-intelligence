@@ -9,22 +9,22 @@
   ],
   "horizons": {
     "1d": {
-      "n": 53,
-      "hit_rate": 0.4717,
-      "mean_return": 0.0243,
+      "n": 54,
+      "hit_rate": 0.4815,
+      "mean_return": 0.0321,
       "median_return": 0
     },
     "7d": {
       "n": 53,
-      "hit_rate": 0.566,
-      "mean_return": 0.0321,
-      "median_return": 0.0086
+      "hit_rate": 0.5849,
+      "mean_return": 0.033,
+      "median_return": 0.0113
     },
     "30d": {
-      "n": 52,
-      "hit_rate": 0.4808,
-      "mean_return": -0.0095,
-      "median_return": -0.0107
+      "n": 53,
+      "hit_rate": 0.4906,
+      "mean_return": -0.0113,
+      "median_return": -0.0062
     }
   },
   "per_call": [
@@ -143,7 +143,7 @@
       "called_at": "2020-09-01T13:21:04.000Z",
       "direction": "sell",
       "matched_by": "stock",
-      "price_at_call": 457.69000244140625
+      "price_at_call": 456.417236328125
     },
     {
       "r_1d": null,
@@ -832,7 +832,7 @@
       "called_at": "2022-10-27T16:30:05.000Z",
       "direction": "buy",
       "matched_by": "stock",
-      "price_at_call": 97.01084899902344
+      "price_at_call": 97.0108642578125
     },
     {
       "r_1d": null,
@@ -910,7 +910,7 @@
       "called_at": "2023-06-16T04:03:56.000Z",
       "direction": "sell",
       "matched_by": "stock",
-      "price_at_call": 42.561370849609375
+      "price_at_call": 42.49345397949219
     },
     {
       "r_1d": 0,
@@ -923,7 +923,7 @@
       "called_at": "2023-06-16T04:10:23.000Z",
       "direction": "sell",
       "matched_by": "stock",
-      "price_at_call": 42.561370849609375
+      "price_at_call": 42.49345397949219
     },
     {
       "r_1d": null,
@@ -1014,7 +1014,7 @@
       "called_at": "2023-11-14T14:29:13.000Z",
       "direction": "buy",
       "matched_by": "stock",
-      "price_at_call": 78.94088745117188
+      "price_at_call": 78.94087982177734
     },
     {
       "r_1d": null,
@@ -1131,7 +1131,7 @@
       "called_at": "2023-12-30T18:22:35.000Z",
       "direction": "hold",
       "matched_by": "stock",
-      "price_at_call": 90.2371597290039
+      "price_at_call": 90.23715209960938
     },
     {
       "r_1d": 0.0138,
@@ -1157,7 +1157,7 @@
       "called_at": "2024-02-21T21:02:34.000Z",
       "direction": "buy",
       "matched_by": "stock",
-      "price_at_call": 67.27700805664062
+      "price_at_call": 67.16963958740234
     },
     {
       "r_1d": -0.1265,
@@ -1209,7 +1209,7 @@
       "called_at": "2024-08-31T17:49:34.000Z",
       "direction": "sell",
       "matched_by": "stock",
-      "price_at_call": 119.04037475585938
+      "price_at_call": 118.85041046142578
     },
     {
       "r_1d": null,
@@ -1287,7 +1287,7 @@
       "called_at": "2024-12-25T03:26:00.000Z",
       "direction": "buy",
       "matched_by": "stock",
-      "price_at_call": 120.4305191040039
+      "price_at_call": 120.43053436279297
     },
     {
       "r_1d": 0.0868,
@@ -1368,17 +1368,17 @@
       "price_at_call": 145.03
     },
     {
-      "r_1d": null,
-      "r_7d": null,
-      "r_30d": null,
+      "r_1d": -0.123,
+      "r_7d": -0.1391,
+      "r_30d": 0.1209,
       "symbol": null,
       "ticker": "TQQQ",
       "post_id": "1910101429425000828",
-      "price_id": null,
+      "price_id": "coingecko:proshares-ultrapro-qqq-dinari-tokenized-etf",
       "called_at": "2025-04-09T22:44:03.000Z",
       "direction": "buy",
-      "matched_by": null,
-      "price_at_call": null
+      "matched_by": "symbol",
+      "price_at_call": 52.61000061035156
     },
     {
       "r_1d": null,
@@ -1407,17 +1407,17 @@
       "price_at_call": 0.458189
     },
     {
-      "r_1d": null,
-      "r_7d": null,
-      "r_30d": null,
+      "r_1d": -0.0529,
+      "r_7d": 0.0212,
+      "r_30d": -0.2781,
       "symbol": null,
       "ticker": "TQQQ",
       "post_id": "1910314726124376454",
-      "price_id": null,
+      "price_id": "coingecko:proshares-ultrapro-qqq-dinari-tokenized-etf",
       "called_at": "2025-04-10T12:51:37.000Z",
       "direction": "sell",
-      "matched_by": null,
-      "price_at_call": null
+      "matched_by": "symbol",
+      "price_at_call": 46.13999938964844
     },
     {
       "r_1d": null,
@@ -1524,19 +1524,6 @@
       "price_at_call": null
     },
     {
-      "r_1d": -0.1991,
-      "r_7d": -0.1026,
-      "r_30d": -0.0638,
-      "symbol": null,
-      "ticker": "MRNA",
-      "post_id": "2090215623041462344",
-      "price_id": "coingecko:moderna-inc-robinhood-token",
-      "called_at": "2026-08-19T23:13:33.000Z",
-      "direction": "buy",
-      "matched_by": "symbol",
-      "price_at_call": 164.4738086791976
-    },
-    {
       "r_1d": 0.0202,
       "r_7d": 0.0852,
       "r_30d": -0.0152,
@@ -1563,17 +1550,30 @@
       "price_at_call": 137.83539442246408
     },
     {
-      "r_1d": -0.0324,
-      "r_7d": -0.0638,
-      "r_30d": -0.2599,
+      "r_1d": null,
+      "r_7d": null,
+      "r_30d": -0.2724,
       "symbol": null,
       "ticker": "UNL",
       "post_id": "2112780491225285006",
-      "price_id": "gt:solana:HZWXsJN7RPa8stkSp187XX9aPWQfmbcoo9Go7zyVE4Wd",
+      "price_id": "gt:solana:Bb5M3QUChvbEhbWUwudb1gqE6PWjcTYddowu3JUeQ3ri",
       "called_at": "2026-10-21T05:38:17.000Z",
       "direction": "buy",
       "matched_by": "ticker",
-      "price_at_call": 0.000013579759473029679
+      "price_at_call": 0.00001356275560358178
+    },
+    {
+      "r_1d": null,
+      "r_7d": null,
+      "r_30d": null,
+      "symbol": null,
+      "ticker": "CYBERSECURITY",
+      "post_id": "2115920436399870078",
+      "price_id": null,
+      "called_at": "2026-10-29T21:35:18.000Z",
+      "direction": "buy",
+      "matched_by": null,
+      "price_at_call": null
     },
     {
       "r_1d": 0,
@@ -1584,20 +1584,46 @@
       "post_id": "2123949893014388933",
       "price_id": "stock:NVDA",
       "called_at": "2026-11-21T01:21:30.000Z",
-      "direction": "buy",
+      "direction": "hold",
       "matched_by": "stock",
-      "price_at_call": 125.52999877929688
+      "price_at_call": 125.3296890258789
+    },
+    {
+      "r_1d": 0.3901,
+      "r_7d": null,
+      "r_30d": null,
+      "symbol": null,
+      "ticker": "STRK",
+      "post_id": "2129242563316269469",
+      "price_id": "coingecko:starknet",
+      "called_at": "2026-12-05T15:52:41.000Z",
+      "direction": "buy",
+      "matched_by": null,
+      "price_at_call": 0.047570938800000004
+    },
+    {
+      "r_1d": null,
+      "r_7d": null,
+      "r_30d": null,
+      "symbol": null,
+      "ticker": "STRK",
+      "post_id": "2129676559329944006",
+      "price_id": "coingecko:starknet",
+      "called_at": "2026-12-06T20:37:13.000Z",
+      "direction": "buy",
+      "matched_by": null,
+      "price_at_call": 0.06369581249999999
     }
   ],
   "hold_pairs": 9,
-  "calls_total": 120,
-  "computed_at": "2026-12-01T05:55:27.195Z",
+  "calls_total": 122,
+  "computed_at": "2026-12-07T13:31:17.166Z",
   "by_direction": {
-    "buy": 79,
-    "hold": 21,
+    "buy": 80,
+    "hold": 22,
     "sell": 20
   },
-  "calls_priced": 53,
+  "calls_priced": 56,
   "price_source": "DefiLlama coins API, small coins found on DexScreener (+ GeckoTerminal); Yahoo Finance (stocks, ETFs, metals)",
   "median_hold_days": 41.4
 }

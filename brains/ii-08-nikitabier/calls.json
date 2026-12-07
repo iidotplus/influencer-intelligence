@@ -1150,16 +1150,6 @@
     "url": "https://x.com/nikitabier/status/2022541499326697541"
   },
   {
-    "date": "2026-08-19",
-    "ticker": "MRNA",
-    "chain": null,
-    "address": null,
-    "direction": "buy",
-    "quote": "With cancer vaccines now being discovered with AI ($MRNA), it seems that the US government might actually grow its way out of its budget deficit.",
-    "post_id": "2090215623041462344",
-    "url": "https://x.com/nikitabier/status/2090215623041462344"
-  },
-  {
     "date": "2026-08-25",
     "ticker": "BITCOIN",
     "chain": null,
@@ -1190,13 +1180,43 @@
     "url": "https://x.com/nikitabier/status/2112780491225285006"
   },
   {
+    "date": "2026-10-29",
+    "ticker": "CYBERSECURITY",
+    "chain": null,
+    "address": null,
+    "direction": "buy",
+    "quote": "I don't own enough cyber security stocks.",
+    "post_id": "2115920436399870078",
+    "url": "https://x.com/nikitabier/status/2115920436399870078"
+  },
+  {
     "date": "2026-11-21",
     "ticker": "NVDA",
     "chain": null,
     "address": null,
-    "direction": "buy",
+    "direction": "hold",
     "quote": "Well, the verdict is out: AI was a fad this whole time and people will stop using it, just like the internet. $NVDA",
     "post_id": "2123949893014388933",
     "url": "https://x.com/nikitabier/status/2123949893014388933"
+  },
+  {
+    "date": "2026-12-05",
+    "ticker": "STRK",
+    "chain": null,
+    "address": null,
+    "direction": "buy",
+    "quote": "The only thing that matters over the long-term is the technology.",
+    "post_id": "2129242563316269469",
+    "url": "https://x.com/nikitabier/status/2129242563316269469"
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "STRK",
+    "chain": null,
+    "address": null,
+    "direction": "buy",
+    "quote": "@Som__008 Most crypto is now obsolete as of 2 weeks ago: Every single one has a finite lifespan as intelligence accelerates. It’s one key pr",
+    "post_id": "2129676559329944006",
+    "url": "https://x.com/nikitabier/status/2129676559329944006"
   }
 ]
