@@ -21,10 +21,10 @@
       "median_return": -0.0136
     },
     "30d": {
-      "n": 76,
-      "hit_rate": 0.6316,
-      "mean_return": 0.0719,
-      "median_return": 0.0499
+      "n": 77,
+      "hit_rate": 0.6234,
+      "mean_return": 0.0684,
+      "median_return": 0.0493
     }
   },
   "per_call": [
@@ -1032,7 +1032,7 @@
     {
       "r_1d": -0.0065,
       "r_7d": -0.0212,
-      "r_30d": null,
+      "r_30d": -0.198,
       "symbol": null,
       "ticker": "BNB",
       "post_id": "2117303255499968865",
@@ -1058,7 +1058,7 @@
   ],
   "hold_pairs": 0,
   "calls_total": 79,
-  "computed_at": "2026-12-01T05:53:52.412Z",
+  "computed_at": "2026-12-07T13:30:08.829Z",
   "by_direction": {
     "buy": 25,
     "hold": 53,
