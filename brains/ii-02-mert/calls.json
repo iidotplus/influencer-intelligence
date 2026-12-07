@@ -3790,16 +3790,6 @@
     "url": "https://x.com/mert/status/2106077183651565647"
   },
   {
-    "date": "2026-10-03",
-    "ticker": "HELIUSPRIVACY",
-    "chain": null,
-    "address": null,
-    "direction": "buy",
-    "quote": "if youre on Solana and haven't thought about @HeliusPrivacy, I humbly guarantee you will fall behind your competitors",
-    "post_id": "2106367720841257227",
-    "url": "https://x.com/mert/status/2106367720841257227"
-  },
-  {
     "date": "2026-10-09",
     "ticker": "ZEC",
     "chain": null,
@@ -3820,14 +3810,14 @@
     "url": "https://x.com/mert/status/2110580548620173419"
   },
   {
-    "date": "2026-10-23",
-    "ticker": "SOL",
+    "date": "2026-11-04",
+    "ticker": "ZEC",
     "chain": null,
     "address": null,
-    "direction": "hold",
-    "quote": "promises made, promises kept thank you anatoly for the generational poverty",
-    "post_id": "2113606821692727329",
-    "url": "https://x.com/mert/status/2113606821692727329"
+    "direction": "buy",
+    "quote": "trillions",
+    "post_id": "2117814639056564276",
+    "url": "https://x.com/mert/status/2117814639056564276"
   },
   {
     "date": "2026-11-17",
@@ -3840,23 +3830,13 @@
     "url": "https://x.com/mert/status/2122694859660083531"
   },
   {
-    "date": "2026-11-18",
-    "ticker": "HELIUSPRIVACY",
+    "date": "2026-12-06",
+    "ticker": "ZEC",
     "chain": null,
     "address": null,
     "direction": "buy",
-    "quote": "if youre moving funds onchain as a business on Solana, get in touch and encrypt your money",
-    "post_id": "2123038349510193318",
-    "url": "https://x.com/mert/status/2123038349510193318"
-  },
-  {
-    "date": "2026-11-20",
-    "ticker": "ETH",
-    "chain": null,
-    "address": null,
-    "direction": "buy",
-    "quote": "BREAKING: Jensen Huang reportedly told employees to buy Ethereum",
-    "post_id": "2123924968723697868",
-    "url": "https://x.com/mert/status/2123924968723697868"
+    "quote": "if you have funds in the [deprecated] sapling or orchard pools, you have 0 reason to not move over to ironwood",
+    "post_id": "2129599334027244023",
+    "url": "https://x.com/mert/status/2129599334027244023"
   }
 ]
