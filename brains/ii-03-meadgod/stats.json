@@ -17,7 +17,7 @@
     "7d": {
       "n": 30,
       "hit_rate": 0.4667,
-      "mean_return": -0.1064,
+      "mean_return": -0.1065,
       "median_return": -0.0036
     },
     "30d": {
@@ -61,10 +61,10 @@
       "symbol": null,
       "ticker": "MON",
       "post_id": "1983523814828028211",
-      "price_id": "coingecko:mon-protocol",
+      "price_id": "ethereum:0xc555D625828c4527d477e595fF1Dd5801B4a600e",
       "called_at": "2025-10-29T13:18:24.000Z",
       "direction": "hold",
-      "matched_by": "symbol",
+      "matched_by": "ticker",
       "price_at_call": 0.017294899795632562
     },
     {
@@ -172,9 +172,9 @@
       "price_at_call": 1.7079611350956706e-7
     },
     {
-      "r_1d": 0.0591,
-      "r_7d": 0.0609,
-      "r_30d": 0.1511,
+      "r_1d": 0.0585,
+      "r_7d": 0.0579,
+      "r_30d": 0.1523,
       "symbol": null,
       "ticker": "MON",
       "post_id": "2021732053033865387",
@@ -182,7 +182,7 @@
       "called_at": "2026-02-11T23:44:18.000Z",
       "direction": "hold",
       "matched_by": "ticker",
-      "price_at_call": 0.019021890655729515
+      "price_at_call": 0.018990499639265402
     },
     {
       "r_1d": 0.0098,
@@ -577,7 +577,7 @@
   ],
   "hold_pairs": 4,
   "calls_total": 42,
-  "computed_at": "2026-11-16T23:46:58.455Z",
+  "computed_at": "2026-12-07T13:27:21.711Z",
   "by_direction": {
     "buy": 22,
     "hold": 6,
