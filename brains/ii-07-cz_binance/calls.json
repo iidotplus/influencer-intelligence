@@ -785,8 +785,28 @@
     "chain": null,
     "address": null,
     "direction": "buy",
-    "quote": "I bought crypto in the past few days, as I got some stablecoins recently. (maybe this is the cause 🤣)",
+    "quote": "I bought crypto in the past few days, as I got some stablecoins recently.",
     "post_id": "2122000010992824627",
     "url": "https://x.com/cz_binance/status/2122000010992824627"
+  },
+  {
+    "date": "2026-12-05",
+    "ticker": "BTC",
+    "chain": null,
+    "address": null,
+    "direction": "hold",
+    "quote": "💯 bitcoin will stay.",
+    "post_id": "2129057705004531804",
+    "url": "https://x.com/cz_binance/status/2129057705004531804"
+  },
+  {
+    "date": "2026-12-07",
+    "ticker": "BTC",
+    "chain": null,
+    "address": null,
+    "direction": "buy",
+    "quote": "Accumulated (bought) more bitcoins over the last month or so. DCA'ed on a (near) daily basis",
+    "post_id": "2129991207699038610",
+    "url": "https://x.com/cz_binance/status/2129991207699038610"
   }
 ]
