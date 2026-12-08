@@ -5340,22 +5340,12 @@
     "url": "https://x.com/theunipcs/status/2109012288099532904"
   },
   {
-    "date": "2026-10-14",
-    "ticker": "SI",
-    "chain": null,
-    "address": null,
-    "direction": "buy",
-    "quote": "i genuinely believe many will look back at this $SI capitulation candle and wish they had bought it",
-    "post_id": "2110460458012717147",
-    "url": "https://x.com/theunipcs/status/2110460458012717147"
-  },
-  {
     "date": "2026-10-15",
     "ticker": "SI",
     "chain": null,
     "address": null,
     "direction": "buy",
-    "quote": "R/R overwhelmingly favors being long",
+    "quote": "many will wish they bought the capitulation on Super Inu / $SI in hindsight price holding this level so strongly on a massive volume spike w",
     "post_id": "2110640499971273217",
     "url": "https://x.com/theunipcs/status/2110640499971273217"
   },
@@ -5424,7 +5414,7 @@
     "ticker": "USELESS",
     "chain": null,
     "address": null,
-    "direction": "hold",
+    "direction": "buy",
     "quote": "$USELESS is going to be the first memecoin to hit $1 BILLION this cycle",
     "post_id": "2112861242263998550",
     "url": "https://x.com/theunipcs/status/2112861242263998550"
@@ -5435,7 +5425,7 @@
     "chain": null,
     "address": null,
     "direction": "buy",
-    "quote": "while you STILL have the chance to buy the lows",
+    "quote": "while you STILL have the chance to buy the lows: $USELESS is the next $DOGE / $PEPE type runner",
     "post_id": "2113955601516515682",
     "url": "https://x.com/theunipcs/status/2113955601516515682"
   },
@@ -5454,10 +5444,20 @@
     "ticker": "SI",
     "chain": "evm",
     "address": "0x39dbed3a2bd333467115de45665cc57f813c4571",
-    "direction": "hold",
+    "direction": "buy",
     "quote": "i've added several more high-conviction picks that i expect to hit 7 figures and become major winners on the next leg: - ethereum:0x69af81e73a73b40adf4f3d4223cd",
     "post_id": "2114750389987774648",
     "url": "https://x.com/theunipcs/status/2114750389987774648"
+  },
+  {
+    "date": "2026-10-27",
+    "ticker": "SI",
+    "chain": null,
+    "address": null,
+    "direction": "buy",
+    "quote": "i think bottom is in after an 88% correction from the first impulsive move to ATH + whale bids starting to come in",
+    "post_id": "2115144959384867183",
+    "url": "https://x.com/theunipcs/status/2115144959384867183"
   },
   {
     "date": "2026-10-28",
@@ -5564,20 +5564,10 @@
     "ticker": "USELESS",
     "chain": null,
     "address": null,
-    "direction": "hold",
+    "direction": "buy",
     "quote": "$USELESS is going to be the first memecoin to hit $1 BILLION this cycle i'm doubling down on this take here!",
     "post_id": "2117254309268087118",
     "url": "https://x.com/theunipcs/status/2117254309268087118"
-  },
-  {
-    "date": "2026-11-04",
-    "ticker": "MARSCOIN",
-    "chain": null,
-    "address": null,
-    "direction": "buy",
-    "quote": "gut tells me $MARSCOIN is VERY close to printing an aggressively explosive double-digit % daily candle",
-    "post_id": "2117941109439566161",
-    "url": "https://x.com/theunipcs/status/2117941109439566161"
   },
   {
     "date": "2026-11-04",
@@ -5708,5 +5698,35 @@
     "quote": "Super Inu / $SI is 100% going to be one of the outperformers on the next leg up",
     "post_id": "2126049451043181012",
     "url": "https://x.com/theunipcs/status/2126049451043181012"
+  },
+  {
+    "date": "2026-12-03",
+    "ticker": "STONK",
+    "chain": null,
+    "address": null,
+    "direction": "buy",
+    "quote": "i think the SI quantum FUD dip is an aggressive buying opportunity for both $STONK and $SI",
+    "post_id": "2128401301138510034",
+    "url": "https://x.com/theunipcs/status/2128401301138510034"
+  },
+  {
+    "date": "2026-12-03",
+    "ticker": "SI",
+    "chain": null,
+    "address": null,
+    "direction": "buy",
+    "quote": "i'm doubling down on my take: $STONK goes higher, and $SI is firmly set to become the #1 play in the entire STONK ecosystem",
+    "post_id": "2128401301138510034",
+    "url": "https://x.com/theunipcs/status/2128401301138510034"
+  },
+  {
+    "date": "2026-12-04",
+    "ticker": "STONK",
+    "chain": null,
+    "address": null,
+    "direction": "sell",
+    "quote": "got stopped on $STONK market has been brutal will probably find a better entry later!",
+    "post_id": "2128888130292088877",
+    "url": "https://x.com/theunipcs/status/2128888130292088877"
   }
 ]
