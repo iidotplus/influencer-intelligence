@@ -1,13 +1,13 @@
 {
   "code": "ii-01",
   "handle": "blknoiz06",
-  "version": 15,
-  "distilled_at": "2026-12-01T06:01:21.583Z",
+  "version": 16,
+  "distilled_at": "2026-12-08T04:37:56.508Z",
   "model": "deepseek-v4-pro",
-  "prompt_tokens_estimate": 35687,
-  "posts_parsed": 100494,
+  "prompt_tokens_estimate": 35640,
+  "posts_parsed": 100537,
   "posts_from": "2017-06-06",
-  "posts_to": "2026-11-27",
+  "posts_to": "2026-12-08",
   "one_line_mind": "Buys fear, sells euphoria, apes memes, never marries a bag",
   "calls_tracked": 2813,
   "files": [
