@@ -3810,21 +3810,11 @@
     "url": "https://x.com/mert/status/2110580548620173419"
   },
   {
-    "date": "2026-11-04",
-    "ticker": "ZEC",
-    "chain": null,
-    "address": null,
-    "direction": "buy",
-    "quote": "trillions",
-    "post_id": "2117814639056564276",
-    "url": "https://x.com/mert/status/2117814639056564276"
-  },
-  {
     "date": "2026-11-17",
     "ticker": "SOL",
     "chain": null,
     "address": null,
-    "direction": "buy",
+    "direction": "hold",
     "quote": "MOGGED I WON, KICK ROCKS @TOLY SOL IS MONEY $1,000",
     "post_id": "2122694859660083531",
     "url": "https://x.com/mert/status/2122694859660083531"
@@ -3838,5 +3828,15 @@
     "quote": "if you have funds in the [deprecated] sapling or orchard pools, you have 0 reason to not move over to ironwood",
     "post_id": "2129599334027244023",
     "url": "https://x.com/mert/status/2129599334027244023"
+  },
+  {
+    "date": "2026-12-07",
+    "ticker": "ZEC",
+    "chain": null,
+    "address": null,
+    "direction": "buy",
+    "quote": "if you are on sapling or orchard, move your funds to ironwood",
+    "post_id": "2129986944834937140",
+    "url": "https://x.com/mert/status/2129986944834937140"
   }
 ]

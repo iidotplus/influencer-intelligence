@@ -10,21 +10,21 @@
   "horizons": {
     "1d": {
       "n": 358,
-      "hit_rate": 0.5196,
-      "mean_return": 0.012,
-      "median_return": 0.0026
+      "hit_rate": 0.5168,
+      "mean_return": 0.0115,
+      "median_return": 0.002
     },
     "7d": {
-      "n": 358,
-      "hit_rate": 0.5363,
-      "mean_return": 0.0237,
-      "median_return": 0.0103
+      "n": 357,
+      "hit_rate": 0.5378,
+      "mean_return": 0.0241,
+      "median_return": 0.0104
     },
     "30d": {
-      "n": 356,
-      "hit_rate": 0.486,
-      "mean_return": 0.0804,
-      "median_return": -0.0126
+      "n": 355,
+      "hit_rate": 0.4873,
+      "mean_return": 0.0813,
+      "median_return": -0.0104
     }
   },
   "per_call": [
@@ -4329,7 +4329,7 @@
       "called_at": "2026-02-23T10:11:59.000Z",
       "direction": "hold",
       "matched_by": "stock",
-      "price_at_call": 635.6137084960938
+      "price_at_call": 635.6136474609375
     },
     {
       "r_1d": 0.0523,
@@ -4982,19 +4982,6 @@
       "price_at_call": 80785.88328804653
     },
     {
-      "r_1d": 0.1217,
-      "r_7d": -0.1288,
-      "r_30d": -0.2066,
-      "symbol": null,
-      "ticker": "ZEC",
-      "post_id": "2117814639056564276",
-      "price_id": "coingecko:zcash",
-      "called_at": "2026-11-04T03:02:11.000Z",
-      "direction": "buy",
-      "matched_by": null,
-      "price_at_call": 1171.4997689856716
-    },
-    {
       "r_1d": 0.0039,
       "r_7d": -0.0525,
       "r_30d": null,
@@ -5003,12 +4990,12 @@
       "post_id": "2122694859660083531",
       "price_id": "coingecko:solana",
       "called_at": "2026-11-17T14:14:26.000Z",
-      "direction": "buy",
+      "direction": "hold",
       "matched_by": null,
       "price_at_call": 73.8220212
     },
     {
-      "r_1d": null,
+      "r_1d": -0.0616,
       "r_7d": null,
       "r_30d": null,
       "symbol": null,
@@ -5019,14 +5006,27 @@
       "direction": "buy",
       "matched_by": null,
       "price_at_call": 828.2939722335116
+    },
+    {
+      "r_1d": null,
+      "r_7d": null,
+      "r_30d": null,
+      "symbol": null,
+      "ticker": "ZEC",
+      "post_id": "2129986944834937140",
+      "price_id": "coingecko:zcash",
+      "called_at": "2026-12-07T17:10:35.000Z",
+      "direction": "buy",
+      "matched_by": null,
+      "price_at_call": 751.0366123204257
     }
   ],
   "hold_pairs": 11,
   "calls_total": 384,
-  "computed_at": "2026-12-07T13:28:04.910Z",
+  "computed_at": "2026-12-08T04:29:18.285Z",
   "by_direction": {
-    "buy": 220,
-    "hold": 142,
+    "buy": 219,
+    "hold": 143,
     "sell": 22
   },
   "calls_priced": 359,
