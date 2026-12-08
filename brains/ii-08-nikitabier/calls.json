@@ -1164,20 +1164,20 @@
     "ticker": "SPCX",
     "chain": null,
     "address": null,
-    "direction": "buy",
+    "direction": "hold",
     "quote": "I don't see this why is news: it's already available on the $SPCX ticker",
     "post_id": "2092357993560252908",
     "url": "https://x.com/nikitabier/status/2092357993560252908"
   },
   {
-    "date": "2026-10-21",
-    "ticker": "UNL",
+    "date": "2026-09-09",
+    "ticker": "APPLE",
     "chain": null,
     "address": null,
     "direction": "buy",
-    "quote": "Funny that basically all AI data centers are being run on natural gas but the cost of NG has been mostly flat or down. $UNL",
-    "post_id": "2112780491225285006",
-    "url": "https://x.com/nikitabier/status/2112780491225285006"
+    "quote": "I’m buying it. GFY Apple.",
+    "post_id": "2097748652337066266",
+    "url": "https://x.com/nikitabier/status/2097748652337066266"
   },
   {
     "date": "2026-10-29",
@@ -1200,21 +1200,21 @@
     "url": "https://x.com/nikitabier/status/2123949893014388933"
   },
   {
-    "date": "2026-12-05",
+    "date": "2026-12-03",
     "ticker": "STRK",
     "chain": null,
     "address": null,
     "direction": "buy",
-    "quote": "The only thing that matters over the long-term is the technology.",
-    "post_id": "2129242563316269469",
-    "url": "https://x.com/nikitabier/status/2129242563316269469"
+    "quote": "Today I'm sharing that I joined @Starknet as an advisor to prepare consumers for the transition to a post-quantum world.",
+    "post_id": "2128539378649641145",
+    "url": "https://x.com/nikitabier/status/2128539378649641145"
   },
   {
     "date": "2026-12-06",
     "ticker": "STRK",
     "chain": null,
     "address": null,
-    "direction": "buy",
+    "direction": "hold",
     "quote": "@Som__008 Most crypto is now obsolete as of 2 weeks ago: Every single one has a finite lifespan as intelligence accelerates. It’s one key pr",
     "post_id": "2129676559329944006",
     "url": "https://x.com/nikitabier/status/2129676559329944006"
