@@ -11,19 +11,19 @@
     "1d": {
       "n": 21,
       "hit_rate": 0.5238,
-      "mean_return": 0.0458,
+      "mean_return": 0.0485,
       "median_return": 0.0065
     },
     "7d": {
       "n": 21,
       "hit_rate": 0.4762,
-      "mean_return": -0.0659,
+      "mean_return": -0.0653,
       "median_return": -0.0055
     },
     "30d": {
       "n": 18,
       "hit_rate": 0.3889,
-      "mean_return": -0.0324,
+      "mean_return": -0.0307,
       "median_return": -0.0962
     }
   },
@@ -289,17 +289,17 @@
       "price_at_call": 1259.6235710434494
     },
     {
-      "r_1d": -0.0922,
-      "r_7d": -0.207,
-      "r_30d": -0.3621,
+      "r_1d": -0.0356,
+      "r_7d": -0.1943,
+      "r_30d": -0.33,
       "symbol": null,
       "ticker": "SPCX",
       "post_id": "2067326045368484137",
-      "price_id": "coingecko:spacex-backpack-securities",
+      "price_id": "coingecko:spacex-robinhood-tokenized-stock",
       "called_at": "2026-06-17T19:18:32.000Z",
       "direction": "hold",
       "matched_by": "symbol",
-      "price_at_call": 197.598142383896
+      "price_at_call": 191.82000732421875
     },
     {
       "r_1d": null,
@@ -334,10 +334,10 @@
       "symbol": null,
       "ticker": "ANTHROPIC",
       "post_id": "2120151012510212247",
-      "price_id": "solana:Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw",
+      "price_id": "coingecko:anthropic-prestocks-2",
       "called_at": "2026-11-10T13:46:06.000Z",
       "direction": "buy",
-      "matched_by": "ticker",
+      "matched_by": "symbol",
       "price_at_call": 924.2330814497572
     },
     {
@@ -347,10 +347,10 @@
       "symbol": null,
       "ticker": "ANTHROPIC",
       "post_id": "2123520886481285607",
-      "price_id": "solana:Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw",
+      "price_id": "coingecko:anthropic-prestocks-2",
       "called_at": "2026-11-19T20:56:47.000Z",
       "direction": "hold",
-      "matched_by": "ticker",
+      "matched_by": "symbol",
       "price_at_call": 608.6811995051687
     },
     {
@@ -360,16 +360,16 @@
       "symbol": null,
       "ticker": "ANTHROPIC",
       "post_id": "2123560388318912562",
-      "price_id": "solana:Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw",
+      "price_id": "coingecko:anthropic-prestocks-2",
       "called_at": "2026-11-19T23:33:45.000Z",
       "direction": "hold",
-      "matched_by": "ticker",
+      "matched_by": "symbol",
       "price_at_call": 472.11592742517183
     }
   ],
   "hold_pairs": 0,
   "calls_total": 26,
-  "computed_at": "2026-11-30T13:43:57.058Z",
+  "computed_at": "2026-12-08T04:30:47.470Z",
   "by_direction": {
     "buy": 22,
     "hold": 4,

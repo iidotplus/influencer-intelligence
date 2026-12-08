@@ -1,13 +1,13 @@
 {
   "code": "ii-11",
   "handle": "vladtenev",
-  "version": 12,
-  "distilled_at": "2026-11-30T13:43:58.609Z",
+  "version": 13,
+  "distilled_at": "2026-12-08T04:30:49.911Z",
   "model": "deepseek-v4-pro",
   "prompt_tokens_estimate": 16877,
-  "posts_parsed": 1537,
+  "posts_parsed": 1543,
   "posts_from": "2012-10-26",
-  "posts_to": "2026-11-29",
+  "posts_to": "2026-12-07",
   "one_line_mind": "Builds access, trusts verifiable proof, and ships the long game.",
   "calls_tracked": 26,
   "files": [
