@@ -35,7 +35,7 @@
       "symbol": null,
       "ticker": "UST",
       "post_id": "1523636175583727616",
-      "price_id": "bsc:0x23396cF899Ca06c4472205fC903bDB4de249D6fC",
+      "price_id": "ethereum:0xa47c8bf37f92aBed4A126BDA807A7b7498661acD",
       "called_at": "2022-05-09T12:09:06.000Z",
       "direction": "sell",
       "matched_by": "ticker",
@@ -633,10 +633,10 @@
       "symbol": null,
       "ticker": "CUPSEY",
       "post_id": "1858954678219776231",
-      "price_id": "solana:5PsnNwPmMtsGZgG6ZqMoDJJi28BR5xpAotXHHiQhpump",
+      "price_id": "coingecko:cupsey",
       "called_at": "2024-11-19T19:25:07.000Z",
       "direction": "buy",
-      "matched_by": "ticker",
+      "matched_by": "symbol",
       "price_at_call": 0.00607943
     },
     {
@@ -902,7 +902,7 @@
   ],
   "hold_pairs": 0,
   "calls_total": 67,
-  "computed_at": "2026-12-08T04:29:10.664Z",
+  "computed_at": "2026-12-14T19:16:51.202Z",
   "by_direction": {
     "buy": 49,
     "hold": 14,
