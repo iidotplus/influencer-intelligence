@@ -9,21 +9,21 @@
   ],
   "horizons": {
     "1d": {
-      "n": 57,
-      "hit_rate": 0.4561,
-      "mean_return": 0.0204,
+      "n": 55,
+      "hit_rate": 0.4182,
+      "mean_return": 0.0192,
       "median_return": 0
     },
     "7d": {
       "n": 55,
-      "hit_rate": 0.5818,
-      "mean_return": 0.033,
-      "median_return": 0.0113
+      "hit_rate": 0.5455,
+      "mean_return": 0.026,
+      "median_return": 0.0082
     },
     "30d": {
-      "n": 54,
+      "n": 52,
       "hit_rate": 0.5,
-      "mean_return": -0.0036,
+      "mean_return": -0.0115,
       "median_return": 0.0027
     }
   },
@@ -117,7 +117,7 @@
       "called_at": "2020-07-14T03:12:56.000Z",
       "direction": "buy",
       "matched_by": "stock",
-      "price_at_call": 136.63133239746094
+      "price_at_call": 136.08653259277344
     },
     {
       "r_1d": null,
@@ -796,17 +796,17 @@
       "price_at_call": 1359.3771130796142
     },
     {
-      "r_1d": 0.0479,
-      "r_7d": 0.1118,
-      "r_30d": 0.2712,
+      "r_1d": null,
+      "r_7d": null,
+      "r_30d": null,
       "symbol": null,
       "ticker": "MINT",
       "post_id": "1545795002541809664",
-      "price_id": "ethereum:0x0CDF9acd87E940837ff21BB40c9fd55F68bba059",
+      "price_id": null,
       "called_at": "2022-07-09T15:40:22.000Z",
       "direction": "buy",
-      "matched_by": "ticker",
-      "price_at_call": 0.017528125917510573
+      "matched_by": null,
+      "price_at_call": null
     },
     {
       "r_1d": null,
@@ -832,7 +832,7 @@
       "called_at": "2022-10-27T16:30:05.000Z",
       "direction": "buy",
       "matched_by": "stock",
-      "price_at_call": 97.0108642578125
+      "price_at_call": 97.01084899902344
     },
     {
       "r_1d": null,
@@ -1014,7 +1014,7 @@
       "called_at": "2023-11-14T14:29:13.000Z",
       "direction": "buy",
       "matched_by": "stock",
-      "price_at_call": 78.9408950805664
+      "price_at_call": 78.62615966796875
     },
     {
       "r_1d": null,
@@ -1157,7 +1157,7 @@
       "called_at": "2024-02-21T21:02:34.000Z",
       "direction": "buy",
       "matched_by": "stock",
-      "price_at_call": 67.16966247558594
+      "price_at_call": 67.16964721679688
     },
     {
       "r_1d": -0.1265,
@@ -1166,10 +1166,10 @@
       "symbol": null,
       "ticker": "DOGWIFHAT",
       "post_id": "1764431294975369258",
-      "price_id": "ethereum:0x8AEC4bbDcfB451aA289bfBD3C2F4E34A44ADa1be",
+      "price_id": "coingecko:dogwifhat-eth",
       "called_at": "2024-03-03T23:22:56.000Z",
       "direction": "hold",
-      "matched_by": "ticker",
+      "matched_by": "symbol",
       "price_at_call": 0.04194884
     },
     {
@@ -1209,7 +1209,7 @@
       "called_at": "2024-08-31T17:49:34.000Z",
       "direction": "sell",
       "matched_by": "stock",
-      "price_at_call": 118.85041809082031
+      "price_at_call": 118.85041046142578
     },
     {
       "r_1d": null,
@@ -1524,43 +1524,30 @@
       "price_at_call": null
     },
     {
-      "r_1d": 0.0202,
-      "r_7d": 0.0852,
-      "r_30d": -0.0152,
+      "r_1d": -0.0199,
+      "r_7d": -0.028,
+      "r_30d": 0.0424,
       "symbol": null,
-      "ticker": "BITCOIN",
+      "ticker": "BTC",
       "post_id": "2092090439402659987",
-      "price_id": "ethereum:0x72e4f9F808C49A2a61dE9C5896298920Dc4EEEa9",
+      "price_id": "coingecko:bitcoin",
       "called_at": "2026-08-25T03:23:24.000Z",
       "direction": "hold",
-      "matched_by": "ticker",
-      "price_at_call": 0.01645389436256664
+      "matched_by": null,
+      "price_at_call": 80687.0298278729
     },
     {
-      "r_1d": 0.0097,
-      "r_7d": 0.0315,
-      "r_30d": 0.0726,
+      "r_1d": -0.0256,
+      "r_7d": -0.0533,
+      "r_30d": -0.2529,
       "symbol": null,
-      "ticker": "SPCX",
-      "post_id": "2092357993560252908",
-      "price_id": "coingecko:spacex-robinhood-tokenized-stock",
-      "called_at": "2026-08-25T21:06:34.000Z",
-      "direction": "hold",
-      "matched_by": "symbol",
-      "price_at_call": 137.83539442246408
-    },
-    {
-      "r_1d": -0.0166,
-      "r_7d": -0.0421,
-      "r_30d": -0.1368,
-      "symbol": null,
-      "ticker": "APPLE",
-      "post_id": "2097748652337066266",
-      "price_id": "solana:H33XL6HHDReCVRgSApZpsXM7Hy7JGyLztRJaGxjapump",
-      "called_at": "2026-09-09T18:07:07.000Z",
+      "ticker": "UNL",
+      "post_id": "2112780491225285006",
+      "price_id": "gt:solana:vxNgZZxs6AH51E8Q933NEvBzED5GtvwN3sEio6Z6LGG",
+      "called_at": "2026-10-21T05:38:17.000Z",
       "direction": "buy",
       "matched_by": "ticker",
-      "price_at_call": 0.00008208508177302582
+      "price_at_call": 0.000013474020163009774
     },
     {
       "r_1d": null,
@@ -1590,7 +1577,7 @@
     },
     {
       "r_1d": -0.0325,
-      "r_7d": null,
+      "r_7d": 0.2786,
       "r_30d": null,
       "symbol": null,
       "ticker": "STRK",
@@ -1603,7 +1590,7 @@
     },
     {
       "r_1d": -0.1779,
-      "r_7d": null,
+      "r_7d": -0.3958,
       "r_30d": null,
       "symbol": null,
       "ticker": "STRK",
@@ -1613,17 +1600,30 @@
       "direction": "hold",
       "matched_by": null,
       "price_at_call": 0.06369581249999999
+    },
+    {
+      "r_1d": null,
+      "r_7d": null,
+      "r_30d": null,
+      "symbol": null,
+      "ticker": "PERFECT",
+      "post_id": "2130806169367384462",
+      "price_id": null,
+      "called_at": "2026-12-09T23:25:53.000Z",
+      "direction": "buy",
+      "matched_by": null,
+      "price_at_call": null
     }
   ],
   "hold_pairs": 9,
   "calls_total": 122,
-  "computed_at": "2026-12-08T04:31:00.482Z",
+  "computed_at": "2026-12-14T19:18:55.784Z",
   "by_direction": {
-    "buy": 78,
-    "hold": 24,
+    "buy": 79,
+    "hold": 23,
     "sell": 20
   },
-  "calls_priced": 57,
+  "calls_priced": 55,
   "price_source": "DefiLlama coins API, small coins found on DexScreener (+ GeckoTerminal); Yahoo Finance (stocks, ETFs, metals)",
   "median_hold_days": 41.4
 }

@@ -1151,7 +1151,7 @@
   },
   {
     "date": "2026-08-25",
-    "ticker": "BITCOIN",
+    "ticker": "BTC",
     "chain": null,
     "address": null,
     "direction": "hold",
@@ -1160,24 +1160,14 @@
     "url": "https://x.com/nikitabier/status/2092090439402659987"
   },
   {
-    "date": "2026-08-25",
-    "ticker": "SPCX",
-    "chain": null,
-    "address": null,
-    "direction": "hold",
-    "quote": "I don't see this why is news: it's already available on the $SPCX ticker",
-    "post_id": "2092357993560252908",
-    "url": "https://x.com/nikitabier/status/2092357993560252908"
-  },
-  {
-    "date": "2026-09-09",
-    "ticker": "APPLE",
+    "date": "2026-10-21",
+    "ticker": "UNL",
     "chain": null,
     "address": null,
     "direction": "buy",
-    "quote": "I’m buying it. GFY Apple.",
-    "post_id": "2097748652337066266",
-    "url": "https://x.com/nikitabier/status/2097748652337066266"
+    "quote": "Funny that basically all AI data centers are being run on natural gas but the cost of NG has been mostly flat or down. $UNL",
+    "post_id": "2112780491225285006",
+    "url": "https://x.com/nikitabier/status/2112780491225285006"
   },
   {
     "date": "2026-10-29",
@@ -1218,5 +1208,15 @@
     "quote": "@Som__008 Most crypto is now obsolete as of 2 weeks ago: Every single one has a finite lifespan as intelligence accelerates. It’s one key pr",
     "post_id": "2129676559329944006",
     "url": "https://x.com/nikitabier/status/2129676559329944006"
+  },
+  {
+    "date": "2026-12-09",
+    "ticker": "PERFECT",
+    "chain": null,
+    "address": null,
+    "direction": "buy",
+    "quote": "I bought a coffee machine after I tried the beta -- which is why I invested.",
+    "post_id": "2130806169367384462",
+    "url": "https://x.com/nikitabier/status/2130806169367384462"
   }
 ]

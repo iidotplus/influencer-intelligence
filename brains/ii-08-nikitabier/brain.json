@@ -1,13 +1,13 @@
 {
   "code": "ii-08",
   "handle": "nikitabier",
-  "version": 22,
-  "distilled_at": "2026-12-08T04:31:10.126Z",
+  "version": 23,
+  "distilled_at": "2026-12-14T19:19:10.336Z",
   "model": "deepseek-v4-pro",
-  "prompt_tokens_estimate": 48123,
-  "posts_parsed": 9346,
+  "prompt_tokens_estimate": 48103,
+  "posts_parsed": 9368,
   "posts_from": "2013-10-05",
-  "posts_to": "2026-12-08",
+  "posts_to": "2026-12-13",
   "one_line_mind": "Builds for the embarrassed few, buys fear, never marries a bag.",
   "calls_tracked": 122,
   "files": [
