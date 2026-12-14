@@ -9,22 +9,22 @@
   ],
   "horizons": {
     "1d": {
-      "n": 358,
-      "hit_rate": 0.5168,
-      "mean_return": 0.0115,
-      "median_return": 0.002
+      "n": 360,
+      "hit_rate": 0.5139,
+      "mean_return": 0.0113,
+      "median_return": 0.0014
     },
     "7d": {
-      "n": 357,
-      "hit_rate": 0.5378,
-      "mean_return": 0.0241,
-      "median_return": 0.0104
+      "n": 360,
+      "hit_rate": 0.5333,
+      "mean_return": 0.0231,
+      "median_return": 0.0097
     },
     "30d": {
-      "n": 355,
-      "hit_rate": 0.4873,
-      "mean_return": 0.0813,
-      "median_return": -0.0104
+      "n": 356,
+      "hit_rate": 0.486,
+      "mean_return": 0.0801,
+      "median_return": -0.0126
     }
   },
   "per_call": [
@@ -854,10 +854,10 @@
       "symbol": null,
       "ticker": "HSOL",
       "post_id": "1788233488178512021",
-      "price_id": "solana:he1iusmfkpAdwvxLNGV8Y1iSbj4rUy6yMhEA3fotn9A",
+      "price_id": "coingecko:helius-staked-sol",
       "called_at": "2024-05-08T15:44:22.000Z",
       "direction": "buy",
-      "matched_by": "ticker",
+      "matched_by": "symbol",
       "price_at_call": 147.18
     },
     {
@@ -867,10 +867,10 @@
       "symbol": null,
       "ticker": "ZETA",
       "post_id": "1790388563978199194",
-      "price_id": "ethereum:0xf091867EC603A6628eD83D274E835539D82e9cc8",
+      "price_id": "coingecko:zetachain",
       "called_at": "2024-05-14T14:27:52.000Z",
       "direction": "buy",
-      "matched_by": "ticker",
+      "matched_by": "symbol",
       "price_at_call": 1.56
     },
     {
@@ -1049,10 +1049,10 @@
       "symbol": null,
       "ticker": "HSOL",
       "post_id": "1820259541616918677",
-      "price_id": "solana:he1iusmfkpAdwvxLNGV8Y1iSbj4rUy6yMhEA3fotn9A",
+      "price_id": "coingecko:helius-staked-sol",
       "called_at": "2024-08-05T00:44:28.000Z",
       "direction": "buy",
-      "matched_by": "ticker",
+      "matched_by": "symbol",
       "price_at_call": 136.71
     },
     {
@@ -1153,10 +1153,10 @@
       "symbol": null,
       "ticker": "HSOL",
       "post_id": "1838077309829759384",
-      "price_id": "solana:he1iusmfkpAdwvxLNGV8Y1iSbj4rUy6yMhEA3fotn9A",
+      "price_id": "coingecko:helius-staked-sol",
       "called_at": "2024-09-23T04:45:55.000Z",
       "direction": "buy",
-      "matched_by": "ticker",
+      "matched_by": "symbol",
       "price_at_call": 151.51
     },
     {
@@ -1166,10 +1166,10 @@
       "symbol": null,
       "ticker": "HSOL",
       "post_id": "1841041941670060241",
-      "price_id": "solana:he1iusmfkpAdwvxLNGV8Y1iSbj4rUy6yMhEA3fotn9A",
+      "price_id": "coingecko:helius-staked-sol",
       "called_at": "2024-10-01T09:06:18.000Z",
       "direction": "buy",
-      "matched_by": "ticker",
+      "matched_by": "symbol",
       "price_at_call": 161.41
     },
     {
@@ -1361,10 +1361,10 @@
       "symbol": null,
       "ticker": "HSOL",
       "post_id": "1874151131829751942",
-      "price_id": "solana:he1iusmfkpAdwvxLNGV8Y1iSbj4rUy6yMhEA3fotn9A",
+      "price_id": "coingecko:helius-staked-sol",
       "called_at": "2024-12-31T17:50:24.000Z",
       "direction": "hold",
-      "matched_by": "ticker",
+      "matched_by": "symbol",
       "price_at_call": 209.63
     },
     {
@@ -1400,10 +1400,10 @@
       "symbol": null,
       "ticker": "HSOL",
       "post_id": "1881398880329470134",
-      "price_id": "solana:he1iusmfkpAdwvxLNGV8Y1iSbj4rUy6yMhEA3fotn9A",
+      "price_id": "coingecko:helius-staked-sol",
       "called_at": "2025-01-20T17:50:22.000Z",
       "direction": "buy",
-      "matched_by": "ticker",
+      "matched_by": "symbol",
       "price_at_call": 253.31
     },
     {
@@ -1595,10 +1595,10 @@
       "symbol": null,
       "ticker": "ALL",
       "post_id": "1895309637324546484",
-      "price_id": "solana:GKHgTd6tqvycgG3mqcZraSZDFR32hXhRgo6sZQtudMsC",
+      "price_id": "coingecko:sallar-2",
       "called_at": "2025-02-28T03:06:45.000Z",
       "direction": "sell",
-      "matched_by": "ticker",
+      "matched_by": "symbol",
       "price_at_call": 0.00057323
     },
     {
@@ -1881,10 +1881,10 @@
       "symbol": null,
       "ticker": "HSOL",
       "post_id": "1911000541024465369",
-      "price_id": "solana:he1iusmfkpAdwvxLNGV8Y1iSbj4rUy6yMhEA3fotn9A",
+      "price_id": "coingecko:helius-staked-sol",
       "called_at": "2025-04-12T10:16:48.000Z",
       "direction": "buy",
-      "matched_by": "ticker",
+      "matched_by": "symbol",
       "price_at_call": 135.46
     },
     {
@@ -2284,10 +2284,10 @@
       "symbol": null,
       "ticker": "HSOL",
       "post_id": "1972300417682796930",
-      "price_id": "solana:he1iusmfkpAdwvxLNGV8Y1iSbj4rUy6yMhEA3fotn9A",
+      "price_id": "coingecko:helius-staked-sol",
       "called_at": "2025-09-28T14:00:37.000Z",
       "direction": "buy",
-      "matched_by": "ticker",
+      "matched_by": "symbol",
       "price_at_call": 222.06
     },
     {
@@ -4234,10 +4234,10 @@
       "symbol": null,
       "ticker": "HSOL",
       "post_id": "2025876283100434880",
-      "price_id": "solana:he1iusmfkpAdwvxLNGV8Y1iSbj4rUy6yMhEA3fotn9A",
+      "price_id": "coingecko:helius-staked-sol",
       "called_at": "2026-02-23T10:11:59.000Z",
       "direction": "hold",
-      "matched_by": "ticker",
+      "matched_by": "symbol",
       "price_at_call": 92.22277261298167
     },
     {
@@ -4368,7 +4368,7 @@
       "called_at": "2026-02-26T18:22:15.000Z",
       "direction": "sell",
       "matched_by": "stock",
-      "price_at_call": 184.1640167236328
+      "price_at_call": 184.16403198242188
     },
     {
       "r_1d": 0.078,
@@ -4964,7 +4964,7 @@
       "post_id": "2108372691845861444",
       "price_id": "coingecko:zcash",
       "called_at": "2026-10-09T01:43:16.000Z",
-      "direction": "buy",
+      "direction": "hold",
       "matched_by": null,
       "price_at_call": 1191.5886112851035
     },
@@ -4982,6 +4982,19 @@
       "price_at_call": 80785.88328804653
     },
     {
+      "r_1d": -0.027,
+      "r_7d": -0.0736,
+      "r_30d": -0.321,
+      "symbol": null,
+      "ticker": "SOL",
+      "post_id": "2113606821692727329",
+      "price_id": "coingecko:solana",
+      "called_at": "2026-10-23T12:21:49.000Z",
+      "direction": "hold",
+      "matched_by": null,
+      "price_at_call": 104.37741963947985
+    },
+    {
       "r_1d": 0.0039,
       "r_7d": -0.0525,
       "r_30d": null,
@@ -4996,40 +5009,53 @@
     },
     {
       "r_1d": -0.0616,
-      "r_7d": null,
+      "r_7d": -0.1213,
       "r_30d": null,
       "symbol": null,
       "ticker": "ZEC",
       "post_id": "2129599334027244023",
       "price_id": "coingecko:zcash",
       "called_at": "2026-12-06T15:30:21.000Z",
-      "direction": "buy",
+      "direction": "hold",
       "matched_by": null,
       "price_at_call": 828.2939722335116
     },
     {
-      "r_1d": null,
-      "r_7d": null,
+      "r_1d": -0.0206,
+      "r_7d": -0.0842,
       "r_30d": null,
       "symbol": null,
       "ticker": "ZEC",
       "post_id": "2129986944834937140",
       "price_id": "coingecko:zcash",
       "called_at": "2026-12-07T17:10:35.000Z",
-      "direction": "buy",
+      "direction": "hold",
       "matched_by": null,
       "price_at_call": 751.0366123204257
+    },
+    {
+      "r_1d": null,
+      "r_7d": null,
+      "r_30d": null,
+      "symbol": null,
+      "ticker": "CA",
+      "post_id": "2132161540446990451",
+      "price_id": null,
+      "called_at": "2026-12-13T17:11:39.000Z",
+      "direction": "buy",
+      "matched_by": null,
+      "price_at_call": null
     }
   ],
   "hold_pairs": 11,
-  "calls_total": 384,
-  "computed_at": "2026-12-08T04:29:18.285Z",
+  "calls_total": 386,
+  "computed_at": "2026-12-14T19:16:57.220Z",
   "by_direction": {
-    "buy": 219,
-    "hold": 143,
+    "buy": 217,
+    "hold": 147,
     "sell": 22
   },
-  "calls_priced": 359,
+  "calls_priced": 360,
   "price_source": "DefiLlama coins API, small coins found on DexScreener (+ GeckoTerminal); Yahoo Finance (stocks, ETFs, metals)",
   "median_hold_days": 65.8
 }

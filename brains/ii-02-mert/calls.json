@@ -3794,7 +3794,7 @@
     "ticker": "ZEC",
     "chain": null,
     "address": null,
-    "direction": "buy",
+    "direction": "hold",
     "quote": "in fact, Zcash will be resistant (on transparent side) by January $10,000",
     "post_id": "2108372691845861444",
     "url": "https://x.com/mert/status/2108372691845861444"
@@ -3808,6 +3808,16 @@
     "quote": "GENTLEMEN HOLD THE LINE",
     "post_id": "2110580548620173419",
     "url": "https://x.com/mert/status/2110580548620173419"
+  },
+  {
+    "date": "2026-10-23",
+    "ticker": "SOL",
+    "chain": null,
+    "address": null,
+    "direction": "hold",
+    "quote": "promises made, promises kept thank you anatoly for the generational poverty https://t.co/wzzANEuAjf",
+    "post_id": "2113606821692727329",
+    "url": "https://x.com/mert/status/2113606821692727329"
   },
   {
     "date": "2026-11-17",
@@ -3824,7 +3834,7 @@
     "ticker": "ZEC",
     "chain": null,
     "address": null,
-    "direction": "buy",
+    "direction": "hold",
     "quote": "if you have funds in the [deprecated] sapling or orchard pools, you have 0 reason to not move over to ironwood",
     "post_id": "2129599334027244023",
     "url": "https://x.com/mert/status/2129599334027244023"
@@ -3834,9 +3844,19 @@
     "ticker": "ZEC",
     "chain": null,
     "address": null,
-    "direction": "buy",
+    "direction": "hold",
     "quote": "if you are on sapling or orchard, move your funds to ironwood",
     "post_id": "2129986944834937140",
     "url": "https://x.com/mert/status/2129986944834937140"
+  },
+  {
+    "date": "2026-12-13",
+    "ticker": "CA",
+    "chain": null,
+    "address": null,
+    "direction": "buy",
+    "quote": "I withdrew money to buy some crypto.",
+    "post_id": "2132161540446990451",
+    "url": "https://x.com/mert/status/2132161540446990451"
   }
 ]
