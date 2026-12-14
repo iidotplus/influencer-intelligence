@@ -35,10 +35,10 @@
       "symbol": null,
       "ticker": "TIME",
       "post_id": "1452737696309329933",
-      "price_id": "bsc:0x3b198e26E473b8faB2085b37978e36c9DE5D7f68",
+      "price_id": "coingecko:chronobank",
       "called_at": "2021-10-25T20:43:52.000Z",
       "direction": "hold",
-      "matched_by": "ticker",
+      "matched_by": "symbol",
       "price_at_call": 44.29618034356514
     },
     {
@@ -200,7 +200,7 @@
   ],
   "hold_pairs": 0,
   "calls_total": 13,
-  "computed_at": "2026-12-08T04:29:27.225Z",
+  "computed_at": "2026-12-14T19:16:58.408Z",
   "by_direction": {
     "buy": 1,
     "hold": 2,

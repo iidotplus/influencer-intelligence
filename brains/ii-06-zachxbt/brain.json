@@ -1,8 +1,8 @@
 {
   "code": "ii-06",
   "handle": "zachxbt",
-  "version": 17,
-  "distilled_at": "2026-12-08T04:29:28.410Z",
+  "version": 18,
+  "distilled_at": "2026-12-14T19:17:00.126Z",
   "model": "deepseek-v4-pro",
   "prompt_tokens_estimate": 27196,
   "posts_parsed": 3705,
