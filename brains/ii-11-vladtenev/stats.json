@@ -11,20 +11,20 @@
     "1d": {
       "n": 21,
       "hit_rate": 0.5238,
-      "mean_return": 0.0485,
+      "mean_return": 0.0458,
       "median_return": 0.0065
     },
     "7d": {
       "n": 21,
       "hit_rate": 0.4762,
-      "mean_return": -0.0653,
+      "mean_return": -0.0659,
       "median_return": -0.0055
     },
     "30d": {
-      "n": 18,
-      "hit_rate": 0.3889,
-      "mean_return": -0.0307,
-      "median_return": -0.0962
+      "n": 19,
+      "hit_rate": 0.3684,
+      "mean_return": -0.0787,
+      "median_return": -0.1234
     }
   },
   "per_call": [
@@ -289,17 +289,17 @@
       "price_at_call": 1259.6235710434494
     },
     {
-      "r_1d": -0.0356,
-      "r_7d": -0.1943,
-      "r_30d": -0.33,
+      "r_1d": -0.0922,
+      "r_7d": -0.207,
+      "r_30d": -0.3621,
       "symbol": null,
       "ticker": "SPCX",
       "post_id": "2067326045368484137",
-      "price_id": "coingecko:spacex-robinhood-tokenized-stock",
+      "price_id": "coingecko:spacex-backpack-securities",
       "called_at": "2026-06-17T19:18:32.000Z",
       "direction": "hold",
       "matched_by": "symbol",
-      "price_at_call": 191.82000732421875
+      "price_at_call": 197.598142383896
     },
     {
       "r_1d": null,
@@ -330,7 +330,7 @@
     {
       "r_1d": -0.0329,
       "r_7d": 0.0335,
-      "r_30d": null,
+      "r_30d": -0.9122,
       "symbol": null,
       "ticker": "ANTHROPIC",
       "post_id": "2120151012510212247",
@@ -369,7 +369,7 @@
   ],
   "hold_pairs": 0,
   "calls_total": 26,
-  "computed_at": "2026-12-08T04:30:47.470Z",
+  "computed_at": "2026-12-14T19:18:28.467Z",
   "by_direction": {
     "buy": 22,
     "hold": 4,
