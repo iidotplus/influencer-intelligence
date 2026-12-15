@@ -2284,10 +2284,10 @@
       "symbol": null,
       "ticker": "HSOL",
       "post_id": "1972300417682796930",
-      "price_id": "coingecko:helius-staked-sol",
+      "price_id": "solana:he1iusmfkpAdwvxLNGV8Y1iSbj4rUy6yMhEA3fotn9A",
       "called_at": "2025-09-28T14:00:37.000Z",
       "direction": "buy",
-      "matched_by": "symbol",
+      "matched_by": "ticker",
       "price_at_call": 222.06
     },
     {
@@ -4234,10 +4234,10 @@
       "symbol": null,
       "ticker": "HSOL",
       "post_id": "2025876283100434880",
-      "price_id": "coingecko:helius-staked-sol",
+      "price_id": "solana:he1iusmfkpAdwvxLNGV8Y1iSbj4rUy6yMhEA3fotn9A",
       "called_at": "2026-02-23T10:11:59.000Z",
       "direction": "hold",
-      "matched_by": "symbol",
+      "matched_by": "ticker",
       "price_at_call": 92.22277261298167
     },
     {
@@ -4329,7 +4329,7 @@
       "called_at": "2026-02-23T10:11:59.000Z",
       "direction": "hold",
       "matched_by": "stock",
-      "price_at_call": 635.6136474609375
+      "price_at_call": 635.128173828125
     },
     {
       "r_1d": 0.0523,
@@ -4368,7 +4368,7 @@
       "called_at": "2026-02-26T18:22:15.000Z",
       "direction": "sell",
       "matched_by": "stock",
-      "price_at_call": 184.16403198242188
+      "price_at_call": 184.1640167236328
     },
     {
       "r_1d": 0.078,
@@ -5049,7 +5049,7 @@
   ],
   "hold_pairs": 11,
   "calls_total": 386,
-  "computed_at": "2026-12-14T19:16:57.220Z",
+  "computed_at": "2026-12-15T12:04:55.053Z",
   "by_direction": {
     "buy": 217,
     "hold": 147,

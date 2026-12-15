@@ -1,8 +1,8 @@
 {
   "code": "ii-02",
   "handle": "mert",
-  "version": 23,
-  "distilled_at": "2026-12-14T19:17:08.294Z",
+  "version": 24,
+  "distilled_at": "2026-12-15T12:05:00.462Z",
   "model": "deepseek-v4-pro",
   "prompt_tokens_estimate": 48799,
   "posts_parsed": 14951,
