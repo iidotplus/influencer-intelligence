@@ -28178,5 +28178,45 @@
     "quote": "maintain a short bias and fade relief rallies",
     "post_id": "2131250469729415335",
     "url": "https://x.com/blknoiz06/status/2131250469729415335"
+  },
+  {
+    "date": "2026-12-15",
+    "ticker": "BTC",
+    "chain": null,
+    "address": null,
+    "direction": "buy",
+    "quote": "my worst two trades since october have been attempting a bitcoin long and shorting anthropic",
+    "post_id": "2132712154633535935",
+    "url": "https://x.com/blknoiz06/status/2132712154633535935"
+  },
+  {
+    "date": "2026-12-15",
+    "ticker": "ANTHROPIC",
+    "chain": null,
+    "address": null,
+    "direction": "sell",
+    "quote": "my worst two trades since october have been attempting a bitcoin long and shorting anthropic",
+    "post_id": "2132712154633535935",
+    "url": "https://x.com/blknoiz06/status/2132712154633535935"
+  },
+  {
+    "date": "2026-12-15",
+    "ticker": "BTC",
+    "chain": null,
+    "address": null,
+    "direction": "sell",
+    "quote": "we will not be doing either of these things for the foreseeable future until things change",
+    "post_id": "2132712314654900617",
+    "url": "https://x.com/blknoiz06/status/2132712314654900617"
+  },
+  {
+    "date": "2026-12-15",
+    "ticker": "ANTHROPIC",
+    "chain": null,
+    "address": null,
+    "direction": "buy",
+    "quote": "we will not be doing either of these things for the foreseeable future until things change",
+    "post_id": "2132712314654900617",
+    "url": "https://x.com/blknoiz06/status/2132712314654900617"
   }
 ]
