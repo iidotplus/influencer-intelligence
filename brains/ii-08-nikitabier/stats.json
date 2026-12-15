@@ -9,21 +9,21 @@
   ],
   "horizons": {
     "1d": {
-      "n": 55,
-      "hit_rate": 0.4182,
-      "mean_return": 0.0192,
+      "n": 54,
+      "hit_rate": 0.4259,
+      "mean_return": 0.02,
       "median_return": 0
     },
     "7d": {
-      "n": 55,
-      "hit_rate": 0.5455,
-      "mean_return": 0.026,
-      "median_return": 0.0082
+      "n": 54,
+      "hit_rate": 0.5556,
+      "mean_return": 0.0275,
+      "median_return": 0.0084
     },
     "30d": {
       "n": 52,
       "hit_rate": 0.5,
-      "mean_return": -0.0115,
+      "mean_return": -0.0119,
       "median_return": 0.0027
     }
   },
@@ -117,7 +117,7 @@
       "called_at": "2020-07-14T03:12:56.000Z",
       "direction": "buy",
       "matched_by": "stock",
-      "price_at_call": 136.08653259277344
+      "price_at_call": 136.0865020751953
     },
     {
       "r_1d": null,
@@ -832,7 +832,7 @@
       "called_at": "2022-10-27T16:30:05.000Z",
       "direction": "buy",
       "matched_by": "stock",
-      "price_at_call": 97.01084899902344
+      "price_at_call": 96.93675994873047
     },
     {
       "r_1d": null,
@@ -1131,7 +1131,7 @@
       "called_at": "2023-12-30T18:22:35.000Z",
       "direction": "hold",
       "matched_by": "stock",
-      "price_at_call": 90.23715209960938
+      "price_at_call": 90.23714447021484
     },
     {
       "r_1d": 0.0138,
@@ -1157,7 +1157,7 @@
       "called_at": "2024-02-21T21:02:34.000Z",
       "direction": "buy",
       "matched_by": "stock",
-      "price_at_call": 67.16964721679688
+      "price_at_call": 67.16963958740234
     },
     {
       "r_1d": -0.1265,
@@ -1209,7 +1209,7 @@
       "called_at": "2024-08-31T17:49:34.000Z",
       "direction": "sell",
       "matched_by": "stock",
-      "price_at_call": 118.85041046142578
+      "price_at_call": 118.85042572021484
     },
     {
       "r_1d": null,
@@ -1274,7 +1274,7 @@
       "called_at": "2024-12-14T17:47:34.000Z",
       "direction": "buy",
       "matched_by": "stock",
-      "price_at_call": 121.75682830810547
+      "price_at_call": 121.7568359375
     },
     {
       "r_1d": 0.0123,
@@ -1287,7 +1287,7 @@
       "called_at": "2024-12-25T03:26:00.000Z",
       "direction": "buy",
       "matched_by": "stock",
-      "price_at_call": 120.43052673339844
+      "price_at_call": 120.43053436279297
     },
     {
       "r_1d": 0.0868,
@@ -1537,17 +1537,17 @@
       "price_at_call": 80687.0298278729
     },
     {
-      "r_1d": -0.0256,
-      "r_7d": -0.0533,
-      "r_30d": -0.2529,
+      "r_1d": null,
+      "r_7d": null,
+      "r_30d": -0.2724,
       "symbol": null,
       "ticker": "UNL",
       "post_id": "2112780491225285006",
-      "price_id": "gt:solana:vxNgZZxs6AH51E8Q933NEvBzED5GtvwN3sEio6Z6LGG",
+      "price_id": "gt:solana:Bb5M3QUChvbEhbWUwudb1gqE6PWjcTYddowu3JUeQ3ri",
       "called_at": "2026-10-21T05:38:17.000Z",
       "direction": "buy",
       "matched_by": "ticker",
-      "price_at_call": 0.000013474020163009774
+      "price_at_call": 0.00001356275560358178
     },
     {
       "r_1d": null,
@@ -1617,7 +1617,7 @@
   ],
   "hold_pairs": 9,
   "calls_total": 122,
-  "computed_at": "2026-12-14T19:18:55.784Z",
+  "computed_at": "2026-12-15T12:06:42.102Z",
   "by_direction": {
     "buy": 79,
     "hold": 23,
