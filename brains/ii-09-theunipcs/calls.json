@@ -5345,7 +5345,7 @@
     "chain": null,
     "address": null,
     "direction": "buy",
-    "quote": "many will look back at this $SI capitulation candle and wish they had bought it",
+    "quote": "i genuinely believe many will look back at this $SI capitulation candle and wish they had bought it",
     "post_id": "2110460458012717147",
     "url": "https://x.com/theunipcs/status/2110460458012717147"
   },
@@ -5354,10 +5354,20 @@
     "ticker": "SI",
     "chain": null,
     "address": null,
-    "direction": "hold",
-    "quote": "i think $SI has bottomed and likely starts outperforming again soon",
-    "post_id": "2110671557186007232",
-    "url": "https://x.com/theunipcs/status/2110671557186007232"
+    "direction": "buy",
+    "quote": "R/R overwhelmingly favors being long",
+    "post_id": "2110640499971273217",
+    "url": "https://x.com/theunipcs/status/2110640499971273217"
+  },
+  {
+    "date": "2026-10-16",
+    "ticker": "MASK",
+    "chain": null,
+    "address": null,
+    "direction": "buy",
+    "quote": "i objectively believe $MASK will become a multibillion-dollar token before the end of the bull run",
+    "post_id": "2111110757735600482",
+    "url": "https://x.com/theunipcs/status/2111110757735600482"
   },
   {
     "date": "2026-10-19",
@@ -5378,6 +5388,16 @@
     "quote": "buy the $USELESS dip thank me later",
     "post_id": "2112467812027334691",
     "url": "https://x.com/theunipcs/status/2112467812027334691"
+  },
+  {
+    "date": "2026-10-20",
+    "ticker": "USELESS",
+    "chain": null,
+    "address": null,
+    "direction": "buy",
+    "quote": "if you believe the bull run is imminent, i'd be looking to aggressively buy or hold $USELESS 'weakness'",
+    "post_id": "2112527398197481831",
+    "url": "https://x.com/theunipcs/status/2112527398197481831"
   },
   {
     "date": "2026-10-20",
@@ -5421,10 +5441,20 @@
   },
   {
     "date": "2026-10-26",
+    "ticker": "CA",
+    "chain": "evm",
+    "address": "0x39dbed3a2bd333467115de45665cc57f813c4571",
+    "direction": "hold",
+    "quote": "i'm still holding 100% of my top runners: - robinhood:0x39dbed3a2bd333467115de45665cc57f813c4571",
+    "post_id": "2114750389987774648",
+    "url": "https://x.com/theunipcs/status/2114750389987774648"
+  },
+  {
+    "date": "2026-10-26",
     "ticker": "SI",
     "chain": "evm",
     "address": "0x39dbed3a2bd333467115de45665cc57f813c4571",
-    "direction": "buy",
+    "direction": "hold",
     "quote": "i've added several more high-conviction picks that i expect to hit 7 figures and become major winners on the next leg: - ethereum:0x69af81e73a73b40adf4f3d4223cd",
     "post_id": "2114750389987774648",
     "url": "https://x.com/theunipcs/status/2114750389987774648"
@@ -5465,7 +5495,7 @@
     "chain": null,
     "address": null,
     "direction": "buy",
-    "quote": "you should be aggressively buying the dips on these cryptocurrencies right now: - $USELESS - $PONS - $MARSCOIN - $MASK - $SI - $PANGEA - $VRAX",
+    "quote": "you should be aggressively buying the dips on these cryptocurrencies right now: - $USELESS",
     "post_id": "2116620510553591996",
     "url": "https://x.com/theunipcs/status/2116620510553591996"
   },
@@ -5475,7 +5505,7 @@
     "chain": null,
     "address": null,
     "direction": "buy",
-    "quote": "you should be aggressively buying the dips on these cryptocurrencies right now: - $USELESS - $PONS - $MARSCOIN - $MASK - $SI - $PANGEA - $VRAX",
+    "quote": "you should be aggressively buying the dips on these cryptocurrencies right now: - $USELESS - $PONS - $MARSCOIN - $MASK - $SI - $PANGEA - $VR",
     "post_id": "2116620510553591996",
     "url": "https://x.com/theunipcs/status/2116620510553591996"
   },
@@ -5485,7 +5515,7 @@
     "chain": null,
     "address": null,
     "direction": "buy",
-    "quote": "you should be aggressively buying the dips on these cryptocurrencies right now: - $USELESS - $PONS - $MARSCOIN - $MASK - $SI - $PANGEA - $VRAX",
+    "quote": "you should be aggressively buying the dips on these cryptocurrencies right now: - $USELESS - $PONS - $MARSCOIN - $MASK - $SI - $PANGEA - $VR",
     "post_id": "2116620510553591996",
     "url": "https://x.com/theunipcs/status/2116620510553591996"
   },
@@ -5495,7 +5525,7 @@
     "chain": null,
     "address": null,
     "direction": "buy",
-    "quote": "you should be aggressively buying the dips on these cryptocurrencies right now: - $USELESS - $PONS - $MARSCOIN - $MASK - $SI - $PANGEA - $VRAX",
+    "quote": "you should be aggressively buying the dips on these cryptocurrencies right now: - $USELESS - $PONS - $MARSCOIN - $MASK - $SI - $PANGEA - $VR",
     "post_id": "2116620510553591996",
     "url": "https://x.com/theunipcs/status/2116620510553591996"
   },
@@ -5505,7 +5535,7 @@
     "chain": null,
     "address": null,
     "direction": "buy",
-    "quote": "you should be aggressively buying the dips on these cryptocurrencies right now: - $USELESS - $PONS - $MARSCOIN - $MASK - $SI - $PANGEA - $VRAX",
+    "quote": "you should be aggressively buying the dips on these cryptocurrencies right now: - $USELESS - $PONS - $MARSCOIN - $MASK - $SI - $PANGEA - $VR",
     "post_id": "2116620510553591996",
     "url": "https://x.com/theunipcs/status/2116620510553591996"
   },
@@ -5515,7 +5545,7 @@
     "chain": null,
     "address": null,
     "direction": "buy",
-    "quote": "you should be aggressively buying the dips on these cryptocurrencies right now: - $USELESS - $PONS - $MARSCOIN - $MASK - $SI - $PANGEA - $VRAX",
+    "quote": "you should be aggressively buying the dips on these cryptocurrencies right now: - $USELESS - $PONS - $MARSCOIN - $MASK - $SI - $PANGEA - $VR",
     "post_id": "2116620510553591996",
     "url": "https://x.com/theunipcs/status/2116620510553591996"
   },
@@ -5525,7 +5555,7 @@
     "chain": null,
     "address": null,
     "direction": "buy",
-    "quote": "you should be aggressively buying the dips on these cryptocurrencies right now: - $USELESS - $PONS - $MARSCOIN - $MASK - $SI - $PANGEA - $VRAX",
+    "quote": "you should be aggressively buying the dips on these cryptocurrencies right now: - $USELESS - $PONS - $MARSCOIN - $MASK - $SI - $PANGEA - $VR",
     "post_id": "2116620510553591996",
     "url": "https://x.com/theunipcs/status/2116620510553591996"
   },
@@ -5656,26 +5686,6 @@
     "address": null,
     "direction": "buy",
     "quote": "i think the SI quantum FUD dip is an aggressive buying opportunity for both $STONK and $SI",
-    "post_id": "2128401301138510034",
-    "url": "https://x.com/theunipcs/status/2128401301138510034"
-  },
-  {
-    "date": "2026-12-03",
-    "ticker": "STONK",
-    "chain": null,
-    "address": null,
-    "direction": "hold",
-    "quote": "i'm doubling down on my take: $STONK goes higher, and $SI is firmly set to become the #1 play in the entire STONK ecosystem i'm positioned accordingly",
-    "post_id": "2128401301138510034",
-    "url": "https://x.com/theunipcs/status/2128401301138510034"
-  },
-  {
-    "date": "2026-12-03",
-    "ticker": "SI",
-    "chain": null,
-    "address": null,
-    "direction": "hold",
-    "quote": "i'm doubling down on my take: $STONK goes higher, and $SI is firmly set to become the #1 play in the entire STONK ecosystem i'm positioned accordingly",
     "post_id": "2128401301138510034",
     "url": "https://x.com/theunipcs/status/2128401301138510034"
   },
