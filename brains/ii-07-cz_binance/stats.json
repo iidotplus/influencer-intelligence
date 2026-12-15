@@ -9,16 +9,16 @@
   ],
   "horizons": {
     "1d": {
-      "n": 81,
-      "hit_rate": 0.4321,
-      "mean_return": -0.0078,
+      "n": 80,
+      "hit_rate": 0.425,
+      "mean_return": -0.0079,
       "median_return": -0.0062
     },
     "7d": {
-      "n": 81,
-      "hit_rate": 0.4691,
-      "mean_return": 0.0124,
-      "median_return": -0.0145
+      "n": 80,
+      "hit_rate": 0.4625,
+      "mean_return": 0.0116,
+      "median_return": -0.0146
     },
     "30d": {
       "n": 77,
@@ -464,7 +464,7 @@
       "symbol": null,
       "ticker": "UST",
       "post_id": "1526129839509487617",
-      "price_id": "ethereum:0xa47c8bf37f92aBed4A126BDA807A7b7498661acD",
+      "price_id": "bsc:0x23396cF899Ca06c4472205fC903bDB4de249D6fC",
       "called_at": "2022-05-16T09:18:02.000Z",
       "direction": "hold",
       "matched_by": "ticker",
@@ -1056,19 +1056,6 @@
       "price_at_call": 64646.617864
     },
     {
-      "r_1d": 0.0031,
-      "r_7d": 0.074,
-      "r_30d": null,
-      "symbol": null,
-      "ticker": "BTC",
-      "post_id": "2129057705004531804",
-      "price_id": "coingecko:bitcoin",
-      "called_at": "2026-12-05T03:38:07.000Z",
-      "direction": "hold",
-      "matched_by": null,
-      "price_at_call": 44202.2584395
-    },
-    {
       "r_1d": -0.0155,
       "r_7d": -0.0157,
       "r_30d": null,
@@ -1096,14 +1083,14 @@
     }
   ],
   "hold_pairs": 0,
-  "calls_total": 82,
-  "computed_at": "2026-12-14T19:17:48.371Z",
+  "calls_total": 81,
+  "computed_at": "2026-12-15T12:06:02.795Z",
   "by_direction": {
     "buy": 26,
-    "hold": 55,
+    "hold": 54,
     "sell": 1
   },
-  "calls_priced": 81,
+  "calls_priced": 80,
   "price_source": "DefiLlama coins API, small coins found on DexScreener (+ GeckoTerminal); Yahoo Finance (stocks, ETFs, metals)",
   "median_hold_days": null
 }

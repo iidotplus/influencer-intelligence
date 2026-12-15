@@ -785,19 +785,9 @@
     "chain": null,
     "address": null,
     "direction": "buy",
-    "quote": "No, Binance did not sell crypto. I bought crypto in the past few days, as I got some stablecoins recently. (maybe this is the cause 🤣)",
+    "quote": "I bought crypto in the past few days, as I got some stablecoins recently.",
     "post_id": "2122000010992824627",
     "url": "https://x.com/cz_binance/status/2122000010992824627"
-  },
-  {
-    "date": "2026-12-05",
-    "ticker": "BTC",
-    "chain": null,
-    "address": null,
-    "direction": "hold",
-    "quote": "💯 bitcoin will stay. At the next ATH, people will say, oh that guy is so lucky to have gotten into crypto early. Well, it's not just that they got in early; it",
-    "post_id": "2129057705004531804",
-    "url": "https://x.com/cz_binance/status/2129057705004531804"
   },
   {
     "date": "2026-12-07",
@@ -805,7 +795,7 @@
     "chain": null,
     "address": null,
     "direction": "buy",
-    "quote": "Accumulated (bought) more bitcoins over the last month or so. DCA'ed on a (near) daily basis (when my script/agent was running, when I wasn't flying, etc). No s",
+    "quote": "Accumulated (bought) more bitcoins over the last month or so. DCA'ed on a (near) daily basis",
     "post_id": "2129991207699038610",
     "url": "https://x.com/cz_binance/status/2129991207699038610"
   },
@@ -815,7 +805,7 @@
     "chain": null,
     "address": null,
     "direction": "hold",
-    "quote": "No selling. No leverage, spot only. Ran out of stablecoins now, which is my usual state.",
+    "quote": "No selling. No leverage, spot only.",
     "post_id": "2129991207699038610",
     "url": "https://x.com/cz_binance/status/2129991207699038610"
   }
